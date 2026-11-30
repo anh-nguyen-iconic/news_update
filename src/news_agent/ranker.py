@@ -26,8 +26,8 @@ ENGAGEMENT_METRICS = ("points", "likes", "star_1d", "upvotes")
 
 
 def weight_factor(weight: float) -> float:
-    """Topic weight 1..3 -> score multiplier 0.7..1.0 (soft, so lower-weight interests still surface)."""
-    return 0.55 + 0.15 * max(1.0, min(3.0, float(weight)))
+    """Topic weight 0..3 -> score multiplier 0.55..1.0 (soft, so lower-weight interests still surface)."""
+    return 0.55 + 0.15 * max(0.0, min(3.0, float(weight)))
 
 
 def relevance(sim: float, floor: float, ceil: float) -> float:

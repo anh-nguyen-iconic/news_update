@@ -33,6 +33,7 @@ def test_relevance_and_weight_factor():
     assert relevance(0.5, 0.7, 0.82) == 0 and relevance(0.9, 0.7, 0.82) == 1
     assert abs(relevance(0.76, 0.7, 0.82) - 0.5) < 1e-9
     assert weight_factor(3) == 1.0 and abs(weight_factor(1) - 0.7) < 1e-9 and weight_factor(9) == 1.0
+    assert abs(weight_factor(0) - 0.55) < 1e-9 and weight_factor(-1) == weight_factor(0)
 
 
 def test_rank_scores_iconic_problems_higher_and_sets_problem_and_section():

@@ -10,7 +10,7 @@ profile: |
 
 # Topics = semantic queries. Every item is embedded (local model) and scored by cosine similarity to each
 # topic's `query`. `iconic: true` marks THE ICONIC business problems (shown as 🎯 on matching items).
-# weight: 1-3 importance. Feedback adjusts a per-topic multiplier (0.5x-2x) in data/feedback.json.
+# weight: 0-3 importance (below 1 = de-prioritise). Feedback adjusts a per-topic multiplier (0.5x-2x) in data/feedback.json.
 topics:
   # --- THE ICONIC problems: discovery & personalisation
   - id: recsys
@@ -94,9 +94,9 @@ topics:
     context: true   # generic outside retail: needs an e-commerce context to count fully
     weight: 2
     query: >-
-      Detecting emerging fashion and product trends from customer search queries, browsing behaviour, sales and social
-      media, search query trend analysis, trend forecasting for buying and assortment planning, popularity prediction
-      of new products.
+      Detecting emerging fashion and product trends early from customer search queries, browsing behaviour and social
+      media: spotting rising styles, colours and keywords, search query trend analysis, trend signals for buying and
+      merchandising teams, popularity of new products.
   - id: customer_intent
     label: Customer behaviour & intent modelling
     iconic: true
@@ -143,7 +143,7 @@ topics:
     label: Forecasting, pricing & inventory
     iconic: true
     context: true   # generic outside retail: needs an e-commerce context to count fully
-    weight: 2
+    weight: 1       # lowered 2026-11-30: reader wants less forecasting content
     query: >-
       Demand forecasting for retail and fashion, time-series forecasting of sales, inventory and stock optimisation,
       dynamic pricing, markdown and promotion optimisation, supply chain planning.
