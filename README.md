@@ -43,7 +43,7 @@ To use Vertex AI instead (billed to a GCP project), leave `GOOGLE_API_KEY` empty
 ### 3. GitHub repository
 1. Push this repo to GitHub.
 2. *Settings → Secrets and variables → Actions* → add the secrets:
-   `GOOGLE_API_KEY`, `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `DIGEST_TO`.
+   `GOOGLE_API_KEY`, `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `DIGEST_TO`. `DIGEST_TO` can list several recipients, comma-separated (e.g. `me@gmail.com, me@work.com`).
 3. *Settings → Actions → General → Workflow permissions* → **Read and write permissions**.
 4. *Actions* tab → **Daily digest** → *Run workflow* to test it now.
 

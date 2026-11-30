@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import smtplib
 import time
 from email.message import EmailMessage
@@ -19,16 +20,33 @@ class EmailNotConfigured(RuntimeError):
     """Raised when Gmail credentials or recipient are missing."""
 
 
+_EMAIL_RE = re.compile(r"^[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+$")
+
+
+def parse_recipients(value: str | None) -> list[str]:
+    """``"a@x.com, b@y.com"`` (comma or semicolon separated) -> unique, validated addresses."""
+    out: list[str] = []
+    for addr in re.split(r"[,;]", value or ""):
+        addr = addr.strip()
+        if not addr:
+            continue
+        if not _EMAIL_RE.match(addr):
+            raise EmailNotConfigured(f"Invalid recipient address in DIGEST_TO: {addr!r}")
+        if addr.lower() not in (a.lower() for a in out):
+            out.append(addr)
+    return out
+
+
 def build_message(settings, subject: str, html: str, text: str, to: str | None = None) -> EmailMessage:
-    recipient = to or settings.digest_to
+    recipients = parse_recipients(to or settings.digest_to)
     if not settings.gmail_user or not settings.gmail_app_password:
         raise EmailNotConfigured("GMAIL_USER and GMAIL_APP_PASSWORD must be set to send email")
-    if not recipient:
+    if not recipients:
         raise EmailNotConfigured("No recipient: set DIGEST_TO (or GMAIL_USER) or pass `to`")
     msg = EmailMessage()
     msg["Subject"] = subject
     msg["From"] = formataddr(("News Agent", settings.gmail_user))
-    msg["To"] = recipient
+    msg["To"] = ", ".join(recipients)
     msg["Date"] = formatdate(localtime=True)
     msg["Message-ID"] = make_msgid(domain=settings.gmail_user.split("@")[-1])
     msg.set_content(text or "", subtype="plain", charset="utf-8")

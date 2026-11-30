@@ -102,3 +102,36 @@ def test_write_preview():
         assert p.read_text(encoding="utf-8") == "<p>hi</p>"
     finally:
         shutil.rmtree(base, ignore_errors=True)
+
+
+def test_multiple_recipients_comma_or_semicolon():
+    import pytest
+
+    from news_agent.emailer import EmailNotConfigured, parse_recipients
+
+    assert parse_recipients("a@x.com, b@y.com.au; a@X.com ,") == ["a@x.com", "b@y.com.au"]
+    assert parse_recipients("") == []
+    with pytest.raises(EmailNotConfigured):
+        parse_recipients("a@x.com, not-an-email")
+
+
+def test_send_email_delivers_to_all_recipients():
+    from dataclasses import replace
+    from email.utils import getaddresses
+
+    from news_agent.config import load_settings
+    from news_agent.emailer import send_email
+
+    sent = []
+
+    class FakeSMTP:
+        def __init__(self, *a, **k): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def login(self, *a): pass
+        def send_message(self, msg): sent.append(msg)
+
+    s = replace(load_settings(), gmail_user="me@gmail.com", gmail_app_password="pw",
+                digest_to="me@gmail.com, anh.nguyen@theiconic.com.au")
+    send_email(s, "subj", "<p>hi</p>", "hi", smtp_factory=FakeSMTP)
+    assert [a for _, a in getaddresses([sent[0]["To"]])] == ["me@gmail.com", "anh.nguyen@theiconic.com.au"]
