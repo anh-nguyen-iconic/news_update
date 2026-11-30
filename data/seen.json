@@ -19,6 +19,10 @@
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": null
  },
+ "arxiv:2603.03988": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "arxiv:2604.00513": {
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": null
@@ -29,6 +33,10 @@
  },
  "arxiv:2608.15662": {
   "first_seen": "2026-11-25T09:19:23+00:00",
+  "stars": null
+ },
+ "arxiv:2608.16274": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "arxiv:2609.04961": {
@@ -65,6 +73,10 @@
  },
  "arxiv:2610.15765": {
   "first_seen": "2026-11-24T10:32:31+00:00",
+  "stars": null
+ },
+ "arxiv:2610.16071": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "arxiv:2610.16569": {
@@ -267,6 +279,10 @@
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": null
  },
+ "arxiv:2611.10016": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "arxiv:2611.10063": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": null
@@ -419,6 +435,10 @@
   "first_seen": "2026-11-18T02:05:23+00:00",
   "stars": null
  },
+ "arxiv:2611.20734": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "arxiv:2611.22033": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": null
@@ -471,6 +491,10 @@
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": null
  },
+ "arxiv:2611.25252": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "arxiv:2611.28368": {
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": null
@@ -515,12 +539,24 @@
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": null
  },
+ "arxiv:2611.31582": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "arxiv:2611.31727": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "arxiv:2611.31951": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": null
  },
  "arxiv:2611.32034": {
   "first_seen": "2026-11-26T02:04:21+00:00",
+  "stars": null
+ },
+ "arxiv:2611.32917": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "arxiv:2611.33653": {
@@ -557,6 +593,10 @@
  },
  "bsky:at://did:plc:2k4dwow7fqauc2sysuzzj6qz/app.bsky.feed.post/3n2wx5kv44c2o": {
   "first_seen": "2026-11-24T10:32:31+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:2qfxpzvxseez4s5tcmlvlssh/app.bsky.feed.post/3n3gux64r322y": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:2swttnibw2v44fsavbv5ly4n/app.bsky.feed.post/3n345nolbns27": {
@@ -719,6 +759,18 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3gvwrpeh22o": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3gvwvajk22o": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3hnktizl22l": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:5agko63vtrwxf7bm53sdphda/app.bsky.feed.post/3n2iqor52522s": {
   "first_seen": "2026-11-18T02:05:23+00:00",
   "stars": null
@@ -765,6 +817,10 @@
  },
  "bsky:at://did:plc:62gdkmpwa7xme36getyqnem3/app.bsky.feed.post/3n22npmijfc2m": {
   "first_seen": "2026-11-12T07:49:51+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:64uzkaydbwywtrvn7ogol22r/app.bsky.feed.post/3n3gql6vqek2s": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:66lbtw2porscqpmair6mir37/app.bsky.feed.post/3n22fpxo4e22i": {
@@ -821,6 +877,10 @@
  },
  "bsky:at://did:plc:7a4j47j42ezdr3au7pxdlzjt/app.bsky.feed.post/3n2lnvmnmms27": {
   "first_seen": "2026-11-19T02:03:48+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:7a4j47j42ezdr3au7pxdlzjt/app.bsky.feed.post/3n3het5vha22c": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:7d7hkphd43rwukszjzxya3yh/app.bsky.feed.post/3mzwvs2rpc22s": {
@@ -935,6 +995,10 @@
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:atfouvujr3qcdkpwjnke7i7e/app.bsky.feed.post/3n3dgfgbp3k2m": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:bak7f4b3jsiqlpyo6o4ejaji/app.bsky.feed.post/3mznc3gapjk2e": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
@@ -965,6 +1029,10 @@
  },
  "bsky:at://did:plc:bii2o576sszvunaymlwnjfmu/app.bsky.feed.post/3n2235hwwsk2m": {
   "first_seen": "2026-11-12T07:49:51+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:bln4loase2zucx4x7dwqqjlg/app.bsky.feed.post/3n3gr37qwl22h": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:blxykzzlsjqc5pxtpux6ogvc/app.bsky.feed.post/3n35zwo3cls2t": {
@@ -1037,6 +1105,18 @@
  },
  "bsky:at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n36tta6yp22k": {
   "first_seen": "2026-11-27T02:04:27+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n3hen53duk2k": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n3hen53ft22k": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n3hen53gsc2k": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:cmvp2dfgs7qrfjo5n27limmf/app.bsky.feed.post/3n2qorcgxks2w": {
@@ -1127,6 +1207,10 @@
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:e6n7jxtu2qrhwvp3j6ib6sq6/app.bsky.feed.post/3n3foakodvk2r": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:e7qyf2qa6ldb5gjlqza5zbtj/app.bsky.feed.post/3n2srm4pobs2v": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": null
@@ -1155,8 +1239,16 @@
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:ep6lal34tprx4l5rv74ea45s/app.bsky.feed.post/3n3cxlknqck2h": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:ewiptcwet7tmsc37avgzcj3u/app.bsky.feed.post/3mzxqedm65s26": {
   "first_seen": "2026-11-11T02:27:48+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:eygaf6v5bvdzz2ueyx2t47u6/app.bsky.feed.post/3n3cbj35y222z": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:eypx7dodaoitos4rbv5ihks3/app.bsky.feed.post/3mzzjun7k7k2h": {
@@ -1203,8 +1295,16 @@
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:fjiupdolgwv45olxgrqgfhjk/app.bsky.feed.post/3n3hxob7jbk2r": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:fk5akj5ydelwa6r7tztyd5ss/app.bsky.feed.post/3n2zqj6uc4s27": {
   "first_seen": "2026-11-24T10:32:31+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:fl6imco5mddpb55uivvemlnr/app.bsky.feed.post/3n3eyunebfk23": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:flkld6ot3qnpckjqkvvtzvfh/app.bsky.feed.post/3n2p6m3ya2c24": {
@@ -1215,8 +1315,16 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n3hv72nknk2b": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:fnwjzfbtnou5ampuqrjx7grm/app.bsky.feed.post/3n2hhwqpkss2y": {
   "first_seen": "2026-11-17T02:02:56+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:fpruhuo22xkm5o7ttr2ktxdo/app.bsky.feed.post/3n3cn3kge4s24": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:fry2xajzhrlzuh2exueu4b6s/app.bsky.feed.post/3mzxpvsafzk2f": {
@@ -1229,6 +1337,10 @@
  },
  "bsky:at://did:plc:fz3kr4g5pnitv6ofmgujfttz/app.bsky.feed.post/3n37rz56iis22": {
   "first_seen": "2026-11-27T02:04:27+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:fzhfqdwpwragamw77hpor7kh/app.bsky.feed.post/3n3dls6yndk2m": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:g5o4liubfrfn4kwii57jxv6h/app.bsky.feed.post/3n2cr7ejfyc2g": {
@@ -1299,6 +1411,10 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:h5scqqpggguw6wbqcnaqgyie/app.bsky.feed.post/3n3f6hejl6k2x": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:h6srr75ahvugj6gts7ql4cpl/app.bsky.feed.post/3mzmut5lfi22t": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
@@ -1329,6 +1445,10 @@
  },
  "bsky:at://did:plc:hakzua5btcgcfjye2yujlhos/app.bsky.feed.post/3n35egttzws2y": {
   "first_seen": "2026-11-26T02:04:21+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:hg6k2wcjsnjqpz7tofhjqtzi/app.bsky.feed.post/3n3f6ff3kak23": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:hh7cjqrtxef47pnib4dz5pui/app.bsky.feed.post/3n35nitbjuk2l": {
@@ -1371,6 +1491,10 @@
   "first_seen": "2026-11-20T02:04:41+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:ietwg3lwymzk7p3lgq7jkxep/app.bsky.feed.post/3n3baip2ays2k": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:imfamhliw5q2fwk6x36hjfj4/app.bsky.feed.post/3n26vpe45gs2t": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": null
@@ -1393,6 +1517,10 @@
  },
  "bsky:at://did:plc:inz4fkbbp7ms3ixufw6xuvdi/app.bsky.feed.post/3n32zmn6tgd2k": {
   "first_seen": "2026-11-25T09:19:23+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:inz4fkbbp7ms3ixufw6xuvdi/app.bsky.feed.post/3n3fnlrnhio2x": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:iti7vnix2e7db6kgujrplkuy/app.bsky.feed.post/3n2x272bur22t": {
@@ -1539,12 +1667,20 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:kkg4fzoql3dezu5b23ut3zsm/app.bsky.feed.post/3n3ehnhaxgk2x": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:kl7mke5uizqxmmbdj22kwhgr/app.bsky.feed.post/3mzqtwi2m3s2s": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": null
  },
  "bsky:at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n2ehor4bmc2a": {
   "first_seen": "2026-11-16T02:47:34+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n3df7p3tss27": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:kqcmjyv4zxfcxzbitkw7z2d6/app.bsky.feed.post/3n2rahx5q2c2v": {
@@ -1573,6 +1709,10 @@
  },
  "bsky:at://did:plc:lcnrh2plboj2yhzk6ndxc6dc/app.bsky.feed.post/3mztsjcxwek22": {
   "first_seen": "2026-11-10T02:24:08+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:lcu3ashmo4zmywmqnj3hh7xk/app.bsky.feed.post/3n3icfi7ruc2r": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:lh52slyfeysqwlq3v6ngoelz/app.bsky.feed.post/3n2wpnjhujt26": {
@@ -1611,6 +1751,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:lugafd6gr6fomwzd5mvwbvwi/app.bsky.feed.post/3n3hmzvdjy22l": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:lws6elilof6c5lyyeck35vzx/app.bsky.feed.post/3n254hnx2ys2b": {
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": null
@@ -1629,6 +1773,10 @@
  },
  "bsky:at://did:plc:m6qz6apx2lengur6uykjozbg/app.bsky.feed.post/3mzwki7h2xk2w": {
   "first_seen": "2026-11-11T02:27:48+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:mcmu2avhuagmjztxqknwwcei/app.bsky.feed.post/3n3c3pfv2vk2z": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:mcxwgi6ytwp72kzqmujcixep/app.bsky.feed.post/3n2mxotwvus23": {
@@ -1659,6 +1807,14 @@
   "first_seen": "2026-11-18T02:05:23+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:mxc7liuon6iq5gzapmmwkq22/app.bsky.feed.post/3n3eksgxurk2f": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:mxc7liuon6iq5gzapmmwkq22/app.bsky.feed.post/3n3el4srz2c2f": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:my5x3kz6owobc5mcncdo4iwc/app.bsky.feed.post/3n33ewl6d2c2y": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": null
@@ -1681,6 +1837,10 @@
  },
  "bsky:at://did:plc:n4765ftlk5sxhgd5low6rqbd/app.bsky.feed.post/3n2l3w2cos22e": {
   "first_seen": "2026-11-19T02:03:48+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:nagdzormqedyupvbk3yhgar2/app.bsky.feed.post/3n3fafhcsuc24": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:nahxc3wqc4ts4vsbymhg3u5f/app.bsky.feed.post/3n22qxshzfc2i": {
@@ -1717,6 +1877,10 @@
  },
  "bsky:at://did:plc:npe7lmp34vtfqitcv5e47qqc/app.bsky.feed.post/3n32u3nj3i22z": {
   "first_seen": "2026-11-25T09:19:23+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:nyjm4ylfid2a7mjm6varxuiq/app.bsky.feed.post/3n3hwgla3ec2s": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:nyxviptfyic2lvuorkr5yy3y/app.bsky.feed.post/3n33k5kyvsq27": {
@@ -1831,6 +1995,10 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:q7qiq4ahzz6udghszw4nfu7m/app.bsky.feed.post/3n3bxktm6v62q": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:qc6xzgctorfsm35w6i3vdebx/app.bsky.feed.post/3n2jgsfue662b": {
   "first_seen": "2026-11-18T02:05:23+00:00",
   "stars": null
@@ -1889,6 +2057,10 @@
  },
  "bsky:at://did:plc:qzuw62ra5pgoy7ohoaj4gd7v/app.bsky.feed.post/3mzyzlngc422h": {
   "first_seen": "2026-11-12T07:49:51+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:r2whjvupgfw55mllpksnombn/app.bsky.feed.post/3n3dt2gojbs2g": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3mzszs2ozjk2f": {
@@ -1959,6 +2131,10 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:sgqw2zixdcjtjjhrm4bw64ny/app.bsky.feed.post/3n3hg7kktus25": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:skdzb3h536wjnuo4daobrlpe/app.bsky.feed.post/3n27xxrq45k2i": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": null
@@ -1969,6 +2145,10 @@
  },
  "bsky:at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n2jm573lv22n": {
   "first_seen": "2026-11-18T02:05:23+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n3cwns7ils2y": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:smmc7qgewrfeuc3fjf2d6j7y/app.bsky.feed.post/3n2qzvmom5c2l": {
@@ -2171,6 +2351,10 @@
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:vwajgkd45f5damhlwimo3bom/app.bsky.feed.post/3n3fcbacq2227": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:vz6ddfvdbjc63lvhbbqwr4o7/app.bsky.feed.post/3n2scvi25es2s": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": null
@@ -2185,6 +2369,10 @@
  },
  "bsky:at://did:plc:wamidydbgu3u6fk3yckaglnz/app.bsky.feed.post/3n35aak5idc2x": {
   "first_seen": "2026-11-26T02:04:21+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:wbrnpfl7uqepxav4cuvvqzto/app.bsky.feed.post/3n3g5roqyu22c": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:we7sidyj3b5or2r7trtpfzt7/app.bsky.feed.post/3n2jkc22rus2t": {
@@ -2371,8 +2559,16 @@
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": null
  },
+ "bsky:at://did:plc:z26yzeduq24ma5ym7uer3i5w/app.bsky.feed.post/3n3g6vu526c2v": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "bsky:at://did:plc:z5rg2lqbuec7haxex7po64nm/app.bsky.feed.post/3n2joagzgyc2y": {
   "first_seen": "2026-11-18T02:05:23+00:00",
+  "stars": null
+ },
+ "bsky:at://did:plc:z6qngg37jyyympbaihmcyaho/app.bsky.feed.post/3n3f6akgyq22k": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "bsky:at://did:plc:zfo3ww2suaikfjuho3lvs7zs/app.bsky.feed.post/3n2fz3ic3ds25": {
@@ -2459,6 +2655,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
  },
+ "doi:10.1108/apjml-03-2026-0697": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "doi:10.1108/k-07-2025-1661": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": null
@@ -2527,6 +2727,10 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": null
  },
+ "doi:10.1145/3799682.3841105": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "doi:10.1145/3840749.3843740": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": null
@@ -2557,6 +2761,10 @@
  },
  "doi:10.33774/coe-2026-5296t": {
   "first_seen": "2026-11-17T02:02:56+00:00",
+  "stars": null
+ },
+ "doi:10.33774/coe-2026-s43nx": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "doi:10.3390/ai7100437": {
@@ -2633,6 +2841,10 @@
  },
  "doi:10.62441/actainnovations.vi.3583": {
   "first_seen": "2026-11-20T02:04:41+00:00",
+  "stars": null
+ },
+ "doi:10.64448/myresearchgo.vol.2.issue.11.15": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "doi:10.65470/resnova.9788117543283.18": {
@@ -2779,6 +2991,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
  },
+ "hf_model:Lucebox/LuceLoop-26B-Fast-GGUF": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "hf_model:MemTensor/MemT-1.0-Pro": {
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": null
@@ -2797,6 +3013,10 @@
  },
  "hf_model:OBLITERATUS/DeepSeek-V4.1-Flash-1017-obliterated": {
   "first_seen": "2026-11-07T04:32:56+00:00",
+  "stars": null
+ },
+ "hf_model:OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "hf_model:OpenUncensored/Inkling-2-Mini-Uncensored": {
@@ -2845,6 +3065,22 @@
  },
  "hf_model:adventists-ai/Sophon-Realtime-v1": {
   "first_seen": "2026-11-12T07:49:51+00:00",
+  "stars": null
+ },
+ "hf_model:ai-sage/GigaAM-v4": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hf_model:ai-sage/GigaChat4-37B-A4B": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hf_model:ai-sage/GigaChat4-37B-A4B-GGUF": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hf_model:ai-sage/GigaChat4-708B-A41B": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "hf_model:akhaliq/MiniMax-H3-Image-Character-Swap": {
@@ -2929,6 +3165,10 @@
  },
  "hf_model:inclusionAI/LingSante-3.1-flash": {
   "first_seen": "2026-11-24T10:32:31+00:00",
+  "stars": null
+ },
+ "hf_model:inclusionAI/Ming-Image-0.2-Design": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "hf_model:internlm/Sage-S2.1-Flash": {
@@ -3035,8 +3275,16 @@
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": null
  },
+ "hf_model:tencent/Hy-MT3-30B-A3B-GGUF": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "hf_model:tencent/Hy4-flash": {
   "first_seen": "2026-11-19T02:03:48+00:00",
+  "stars": null
+ },
+ "hf_model:tencent/OmniEVIE-4B": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "hf_model:tencent/Qwen3.8-27B-DSpine-b16": {
@@ -4927,6 +5175,154 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": null
  },
+ "hn:50665337": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50669096": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50669673": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50670180": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50670443": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50671342": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50671651": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50676752": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50678242": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50680841": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50681616": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50686688": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50687448": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50687817": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50687973": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50689816": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50689903": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50690043": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50690267": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50690404": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50690625": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50690685": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50691466": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50692564": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50692592": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693315": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693326": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693390": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693569": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693574": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693617": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693623": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693631": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693649": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50693812": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50694072": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "hn:50694304": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "reddit:1xp8as6": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
@@ -5607,6 +6003,10 @@
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": 553
  },
+ "repo:acane0320/tomoru": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 505
+ },
  "repo:accumulatemore/opencv": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 680
@@ -5679,6 +6079,10 @@
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": 516
  },
+ "repo:aharley/pips": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 605
+ },
  "repo:ai-dynamo/aiperf": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 857
@@ -5691,6 +6095,22 @@
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": 2017
  },
+ "repo:ai4bharat/indicnlp_catalog": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 642
+ },
+ "repo:ai4bharat/indictrans2": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 500
+ },
+ "repo:aim-harvard/pyradiomics": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1469
+ },
+ "repo:air-thu/dair-v2x": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 657
+ },
  "repo:aiscientists-dev/academic-humanizer": {
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": 4564
@@ -5698,6 +6118,10 @@
  "repo:akcodez/higgsfield-claude-skills": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 501
+ },
+ "repo:akshitagupta15june/face-x": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 851
  },
  "repo:albertpumarola/d-nerf": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -5728,8 +6152,8 @@
   "stars": 3793
  },
  "repo:alesha-pro/llm.asm": {
-  "first_seen": "2026-11-27T02:04:27+00:00",
-  "stars": 833
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 3312
  },
  "repo:alexa-pi/alexapideprecated": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -5750,6 +6174,10 @@
  "repo:alexsergivan/kwant": {
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": 519
+ },
+ "repo:alexturkey/voxcpm2-turkce-ses-tasarimi": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 500
  },
  "repo:alganzory/haramblur": {
   "first_seen": "2026-11-23T02:03:01+00:00",
@@ -5971,6 +6399,10 @@
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": 2007
  },
+ "repo:asgeirtj/system_prompts_leaks": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 73522
+ },
  "repo:ashishpatel26/500-ai-agents-projects": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 40472
@@ -6079,6 +6511,10 @@
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 1772
  },
+ "repo:beautifulrem/forge-neo-remi": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1192
+ },
  "repo:beiwocaishijia/gezhi-sheets": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 549
@@ -6155,6 +6591,10 @@
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 601
  },
+ "repo:brevdev/launchables": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1820
+ },
  "repo:brightmart/nlp_chinese_corpus": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 9938
@@ -6219,6 +6659,10 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 685
  },
+ "repo:carlgao4/demucs-gui": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1217
+ },
  "repo:casia-lmc-lab/fastsam": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 8430
@@ -6235,9 +6679,21 @@
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 502
  },
+ "repo:ccmahua/chattts-enhanced": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 839
+ },
+ "repo:center-for-threat-informed-defense/tram": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 593
+ },
  "repo:cgpotts/cs224u": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 2196
+ },
+ "repo:cgtuebingen/3d-re-gen": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 640
  },
  "repo:cheaper-inference/omniroute": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -6283,6 +6739,10 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 10067
  },
+ "repo:clipy-recorder/clipy": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 654
+ },
  "repo:cloudflare/kitesurf": {
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": 1808
@@ -6298,6 +6758,10 @@
  "repo:cmu-perceptual-computing-lab/monoculartotalcapture": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 677
+ },
+ "repo:cmu-sei/ghosts": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 748
  },
  "repo:cmusatyalab/mega-nerf": {
   "first_seen": "2026-11-12T07:49:51+00:00",
@@ -6351,6 +6815,10 @@
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 3492
  },
+ "repo:continuum-ai-corp/orca-ai-incident-archive": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 505
+ },
  "repo:continuum-ai-corp/orcareplay": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 512
@@ -6383,6 +6851,10 @@
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": 501
  },
+ "repo:criteo/autofaiss": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 907
+ },
  "repo:crosstalk-solutions/project-nomad": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 43178
@@ -6390,6 +6862,22 @@
  "repo:crownpku/awesome-chinese-nlp": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 7918
+ },
+ "repo:cskwork/scopeweaver": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1204
+ },
+ "repo:ctrlspice/otel-desktop-viewer": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1336
+ },
+ "repo:cubicasa/cubicasa5k": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 636
+ },
+ "repo:cuhk-aim-group/u-kan": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 563
  },
  "repo:cursor/plugins": {
   "first_seen": "2026-11-19T02:03:48+00:00",
@@ -6471,6 +6959,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 45001
  },
+ "repo:dataoceanai/dolphin": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 800
+ },
  "repo:datavane/tis": {
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 1449
@@ -6547,6 +7039,10 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 1380
  },
+ "repo:digitalocean/godo": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1547
+ },
  "repo:dingxiaoh/acnet": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 852
@@ -6611,6 +7107,10 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 504
  },
+ "repo:duolingo/halflife-regression": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 587
+ },
  "repo:duyunzhoudyz/dyz-gongwen-skills": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 570
@@ -6642,6 +7142,10 @@
  "repo:ed-donner/production": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 504
+ },
+ "repo:eelbaz/recursive-self-improving-loopers": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 584
  },
  "repo:egonex-ai/understand-anything": {
   "first_seen": "2026-11-10T02:24:08+00:00",
@@ -6683,6 +7187,10 @@
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 588
  },
+ "repo:enjalot/latent-scope": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 800
+ },
  "repo:envision-research/luciddreamer": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 827
@@ -6695,6 +7203,10 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 677
  },
+ "repo:erkamyaman/rea-games": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 500
+ },
  "repo:erkamyaman/rust-anything": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 7682
@@ -6702,6 +7214,10 @@
  "repo:erkamyaman/safe-anything": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 550
+ },
+ "repo:erkamyaman/unslop-anything": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 519
  },
  "repo:erlichliu/whisper-input": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -6759,6 +7275,10 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 692
  },
+ "repo:fatihaydost/brand-identity-skill": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 504
+ },
  "repo:fendouai/viralforge": {
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 501
@@ -6774,6 +7294,10 @@
  "repo:fengdu78/lihang-code": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 19604
+ },
+ "repo:fengyiqicoder/awesome-fable-5.2": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1130
  },
  "repo:filtalgo/filtmall-shopping-skill": {
   "first_seen": "2026-11-09T00:34:56+00:00",
@@ -6866,6 +7390,10 @@
  "repo:fumbdendade19718/blender-ai-copilot-desk": {
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": 503
+ },
+ "repo:gabrielelozupone/kokon": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 501
  },
  "repo:gair-nlp/openresearcher": {
   "first_seen": "2026-11-12T07:49:51+00:00",
@@ -6964,8 +7492,8 @@
   "stars": 16709
  },
  "repo:google-gemini/demolab": {
-  "first_seen": "2026-11-27T02:04:27+00:00",
-  "stars": 533
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 2347
  },
  "repo:google-health/medgemma": {
   "first_seen": "2026-11-26T02:04:21+00:00",
@@ -7043,9 +7571,21 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 143241
  },
+ "repo:graphistry/pygraphistry": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 2584
+ },
+ "repo:groveco/content-engine": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 540
+ },
  "repo:guaguastandup/zotero-pdf2zh": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 8409
+ },
+ "repo:guildai/guildai": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 910
  },
  "repo:gulucaptain/best-paper-writing-skill": {
   "first_seen": "2026-11-24T10:32:31+00:00",
@@ -7059,9 +7599,17 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 503
  },
+ "repo:guyuehome/guyueclass": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 717
+ },
  "repo:h4ckf0r0day/obscura": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 30982
+ },
+ "repo:haiyangliu0/character-policy": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1323
  },
  "repo:hako-mikan/sd-webui-supermerger": {
   "first_seen": "2026-11-09T00:34:56+00:00",
@@ -7102,6 +7650,10 @@
  "repo:helsinki-nlp/tatoeba-challenge": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 856
+ },
+ "repo:hengyiwang/amb3r": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 517
  },
  "repo:herdrdev/herdr": {
   "first_seen": "2026-11-09T00:34:56+00:00",
@@ -7171,6 +7723,10 @@
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 6328
  },
+ "repo:homelab-00/transcriptionsuite": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 820
+ },
  "repo:hongsukchoi/videomimic": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 845
@@ -7178,6 +7734,10 @@
  "repo:honlan/beautygan": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 698
+ },
+ "repo:hotdata-dev/hotdata-cli": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1792
  },
  "repo:hovocope135-tech/dsh-projects": {
   "first_seen": "2026-11-27T02:04:27+00:00",
@@ -7190,6 +7750,10 @@
  "repo:hruiccc/ruic-oc-ferry": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 500
+ },
+ "repo:hslix/lixassistantlimbuscompany": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1344
  },
  "repo:huangjunjie2017/bevdet": {
   "first_seen": "2026-11-25T09:19:23+00:00",
@@ -7247,6 +7811,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 17791
  },
+ "repo:illuin-tech/colpali": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 2861
+ },
  "repo:illyism/seo-skills": {
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": 1090
@@ -7254,6 +7822,10 @@
  "repo:img2threejs/img2threejs": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 20827
+ },
+ "repo:imperialcollegelondon/covid19model": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 940
  },
  "repo:impira/docquery": {
   "first_seen": "2026-11-25T09:19:23+00:00",
@@ -7279,9 +7851,17 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 17516
  },
+ "repo:infinitensor/ninetoothed": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 507
+ },
  "repo:infrasys-ai/aiinfra": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 8554
+ },
+ "repo:ing-bank/popmon": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 512
  },
  "repo:ink-q/agy-fast": {
   "first_seen": "2026-11-26T02:04:21+00:00",
@@ -7319,9 +7899,17 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 1448
  },
+ "repo:irom-princeton/dppo": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 881
+ },
  "repo:ishandutta2007/top-ai-repos": {
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 500
+ },
+ "repo:jackson-cmd/risk-aware-trading-agents": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 501
  },
  "repo:jackson-video-resources/markov-hedge-fund-method": {
   "first_seen": "2026-11-12T07:49:51+00:00",
@@ -7467,6 +8055,10 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 1396
  },
+ "repo:jushengzhang/ce-graph": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 507
+ },
  "repo:justfollowus/natural-language-processing": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 831
@@ -7496,8 +8088,8 @@
   "stars": 505
  },
  "repo:kajisho5/ffmpeg-skill": {
-  "first_seen": "2026-11-17T02:02:56+00:00",
-  "stars": 6113
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 12440
  },
  "repo:kakaobrain/karlo": {
   "first_seen": "2026-11-10T02:24:08+00:00",
@@ -7538,6 +8130,10 @@
  "repo:kinglittleq/superpoint_slam": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 675
+ },
+ "repo:kiteco/kiteco-public": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 767
  },
  "repo:kiyi671/ahabassistantlimbuscompany": {
   "first_seen": "2026-11-23T02:03:01+00:00",
@@ -7627,6 +8223,10 @@
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 575
  },
+ "repo:lamda-nesy/research-starter-kit": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 10583
+ },
  "repo:larashero3-dotcom/lieflat-less-ai-tone": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 6175
@@ -7675,6 +8275,10 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 5223
  },
+ "repo:lindermanlab/ssm": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 731
+ },
  "repo:linknimiball1974/ai-texture-forge": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 625
@@ -7702,6 +8306,10 @@
  "repo:liyupi/ai-promo-video-maker": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 500
+ },
+ "repo:lizhe00/animatablegaussians": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1104
  },
  "repo:lllyasviel/framepack": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -7771,6 +8379,10 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 24501
  },
+ "repo:mac-vo/mac-vo": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 958
+ },
  "repo:madebyollin/maple-diffusion": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 824
@@ -7794,6 +8406,10 @@
  "repo:majorminorlabs/hermes-voice": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 512
+ },
+ "repo:makinarocks/awesome-industrial-machine-datasets": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 569
  },
  "repo:maojindao55/botgroup.chat": {
   "first_seen": "2026-11-25T09:19:23+00:00",
@@ -7830,6 +8446,10 @@
  "repo:max-sixty/worktrunk": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 11696
+ },
+ "repo:mbzuai-nlp/lamini-lm": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 820
  },
  "repo:mcg-nju/ema-vfi": {
   "first_seen": "2026-11-12T07:49:51+00:00",
@@ -7891,6 +8511,10 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 501
  },
+ "repo:mervinpraison/praisonai": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 9729
+ },
  "repo:meta-recsys/generative-recommenders": {
   "first_seen": "2026-11-24T10:32:31+00:00",
   "stars": 2031
@@ -7906,6 +8530,10 @@
  "repo:meta/prophet": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 20474
+ },
+ "repo:metriport/metriport": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 801
  },
  "repo:miaai-lab/deepseek-v4.1-flash-1017-2x-dgx-sparks": {
   "first_seen": "2026-11-24T10:32:31+00:00",
@@ -8003,6 +8631,10 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 505
  },
+ "repo:mil-tokyo/mcd_da": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 577
+ },
  "repo:milind-soni/openmausbot": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 14140
@@ -8047,6 +8679,10 @@
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 576
  },
+ "repo:mitre/advmlthreatmatrix": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1115
+ },
  "repo:mizorewww/course2md": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 513
@@ -8079,6 +8715,14 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 13348
  },
+ "repo:modem-works/terra": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 703
+ },
+ "repo:modular/llm-inference-handbook": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 500
+ },
  "repo:moessif/code-video-showcase": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 501
@@ -8095,6 +8739,10 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 546
  },
+ "repo:moona3k/macparakeet": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 797
+ },
  "repo:morluto/rea": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 436135
@@ -8110,6 +8758,10 @@
  "repo:mshumer/autonomous-researcher": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 826
+ },
+ "repo:msitarzewski/agency-agents": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 171273
  },
  "repo:multica-ai/andrej-karpathy-skills": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -8140,8 +8792,8 @@
   "stars": 211353
  },
  "repo:n8n-io/nod": {
-  "first_seen": "2026-11-16T02:47:34+00:00",
-  "stars": 1462
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 5035
  },
  "repo:n8n-io/skills": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -8215,6 +8867,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 145946
  },
+ "repo:nexu-io/opengame": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 3182
+ },
  "repo:nexu-io/openmotion": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 11523
@@ -8246,6 +8902,10 @@
  "repo:ninehills/patentwriteragent": {
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 580
+ },
+ "repo:niyouqianma/workbuddy2api-hub": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 506
  },
  "repo:nju-3dv/relightable3dgaussian": {
   "first_seen": "2026-11-10T02:24:08+00:00",
@@ -8300,8 +8960,8 @@
   "stars": 836
  },
  "repo:nvidia/auto-ontology": {
-  "first_seen": "2026-11-07T04:32:56+00:00",
-  "stars": 8185
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 17293
  },
  "repo:nvidia/skillevaluator": {
   "first_seen": "2026-11-17T02:02:56+00:00",
@@ -8326,6 +8986,10 @@
  "repo:obsidianmd/obsidian-skills": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 52696
+ },
+ "repo:odpi/egeria": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 924
  },
  "repo:odysseus-dev/odysseus": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -8455,6 +9119,10 @@
   "first_seen": "2026-11-18T02:05:23+00:00",
   "stars": 41141
  },
+ "repo:pachterlab/bi-be-cs-183-2023": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 556
+ },
  "repo:packtpublishing/python-feature-engineering-cookbook": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 502
@@ -8507,6 +9175,14 @@
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": 1154
  },
+ "repo:perfanalytics/pose2sim": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 897
+ },
+ "repo:personalrobotics/openchisel": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 508
+ },
  "repo:peteonrails/voxtype": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 1820
@@ -8527,9 +9203,17 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 508
  },
+ "repo:phuselab/pyvhr": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 600
+ },
  "repo:pierridotite/mobile-agent-testers": {
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 2409
+ },
+ "repo:pietheinstrengholt/rssmonster": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 580
  },
  "repo:pinchtab/pinchtab": {
   "first_seen": "2026-11-13T07:27:30+00:00",
@@ -8559,6 +9243,10 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 504
  },
+ "repo:pluralsh/plural": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1510
+ },
  "repo:pluviobyte/saas-growth-agents": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 517
@@ -8567,9 +9255,17 @@
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": 558
  },
+ "repo:poe-platform/server-bot-quick-start": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1347
+ },
  "repo:pointcept/sampart3d": {
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 583
+ },
+ "repo:polymathicai/the_well": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 4607
  },
  "repo:potterremember37/capri-ai-desktop": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -8582,6 +9278,10 @@
  "repo:precygtrucqui1981/blender-ai-copilot-lab": {
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": 506
+ },
+ "repo:presenseradar/openradar": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 963
  },
  "repo:primihub/primihub": {
   "first_seen": "2026-11-27T02:04:27+00:00",
@@ -8618,6 +9318,10 @@
  "repo:pur1fying/blue_archive_auto_script": {
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": 1542
+ },
+ "repo:pymanopt/pymanopt": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 913
  },
  "repo:pymc-devs/pymc": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -8667,9 +9371,21 @@
   "first_seen": "2026-11-17T02:02:56+00:00",
   "stars": 512
  },
+ "repo:rai-opensource/vlfm": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 840
+ },
+ "repo:railwayapp/cli": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 634
+ },
  "repo:rainbowluocs/gamer": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 643
+ },
+ "repo:raivnlab/mrl": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 673
  },
  "repo:rapidsai/jupyterlab-nvdashboard": {
   "first_seen": "2026-11-10T02:24:08+00:00",
@@ -8735,6 +9451,10 @@
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 77687
  },
+ "repo:rois-codh/kmnist": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 763
+ },
  "repo:rosettacommons/rfd4-proteina": {
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 576
@@ -8787,6 +9507,10 @@
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 500
  },
+ "repo:sap-tutorials/tutorials": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 941
+ },
  "repo:sarpstar/cinecode": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 1205
@@ -8814,6 +9538,10 @@
  "repo:secureai-tools/secureai-tools": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 1721
+ },
+ "repo:securefederatedai/openfederatedlearning": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 845
  },
  "repo:seed3d/dora": {
   "first_seen": "2026-11-25T09:19:23+00:00",
@@ -8935,6 +9663,10 @@
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 509
  },
+ "repo:sonicloudtech/mouse-mcp": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1138
+ },
  "repo:sonos/nlu-benchmark": {
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 512
@@ -8950,6 +9682,10 @@
  "repo:speaches-ai/speaches": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 3766
+ },
+ "repo:spikeinterface/spikeinterface": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 881
  },
  "repo:squeezeailab/tinyagent": {
   "first_seen": "2026-11-12T07:49:51+00:00",
@@ -8986,6 +9722,10 @@
  "repo:stanford-futuredata/macrobase": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 671
+ },
+ "repo:stanfordhci/genagents": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 635
  },
  "repo:stanfordnlp/corenlp": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -9051,6 +9791,26 @@
   "first_seen": "2026-11-12T07:49:51+00:00",
   "stars": 9926
  },
+ "repo:susiai/susi_android_v1": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1000
+ },
+ "repo:susiai/susi_brain": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 951
+ },
+ "repo:susiai/susi_builder_web": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1033
+ },
+ "repo:susiai/susi_device": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1000
+ },
+ "repo:susiai/susi_shell": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 999
+ },
  "repo:sxp-simon/panache": {
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": 572
@@ -9083,6 +9843,10 @@
   "first_seen": "2026-11-23T02:03:01+00:00",
   "stars": 1803
  },
+ "repo:tableau/tabpy": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1654
+ },
  "repo:taboospecialistblade/ai--manus2.0": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 651
@@ -9093,6 +9857,10 @@
  },
  "repo:takuya-takeuchi/dlibdotnet": {
   "first_seen": "2026-11-12T07:49:51+00:00",
+  "stars": 500
+ },
+ "repo:talsiach/take-one": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": 500
  },
  "repo:tangency-labs/solidcraft": {
@@ -9163,9 +9931,17 @@
   "first_seen": "2026-11-11T02:27:48+00:00",
   "stars": 586
  },
+ "repo:tencentedgeone/edgeone-makers-tools": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1840
+ },
  "repo:tesseract-ocr/tessdata": {
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 7682
+ },
+ "repo:textflint/textflint": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 653
  },
  "repo:thedotmack/claude-mem": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -9427,6 +10203,14 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": 8231
  },
+ "repo:ucb-bar/gemmini": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1601
+ },
+ "repo:ucbrise/clipper": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1417
+ },
  "repo:uclanlp/openvlharness": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 507
@@ -9547,6 +10331,14 @@
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": 651
  },
+ "repo:visinf/insid3": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 810
+ },
+ "repo:vivo/bluepixel": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 789
+ },
  "repo:vladimirrott/mojo-dllm": {
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 501
@@ -9567,6 +10359,10 @@
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 1001
  },
+ "repo:vye16/slahmr": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 537
+ },
  "repo:w01fb0ss/pibot": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 532
@@ -9582,6 +10378,10 @@
  "repo:wangle1218/kbqa-for-diagnosis": {
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": 1488
+ },
+ "repo:wangt-cn/disco": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1072
  },
  "repo:wangzan101/mika": {
   "first_seen": "2026-11-07T04:32:56+00:00",
@@ -9602,6 +10402,10 @@
  "repo:wasserth/totalsegmentator": {
   "first_seen": "2026-11-20T02:04:41+00:00",
   "stars": 3165
+ },
+ "repo:wavespeedai/waverless": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 635
  },
  "repo:webbookkeeper/github-copilot-app": {
   "first_seen": "2026-11-16T02:47:34+00:00",
@@ -9628,12 +10432,16 @@
   "stars": 693
  },
  "repo:whitebr1ck/agy-powertools": {
-  "first_seen": "2026-11-26T02:04:21+00:00",
-  "stars": 571
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 2630
  },
  "repo:whitphx/streamlit-webrtc": {
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": 1714
+ },
+ "repo:whu-usi3dv/vistadream": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 555
  },
  "repo:wici-ai/inferssd": {
   "first_seen": "2026-11-13T07:27:30+00:00",
@@ -9695,6 +10503,10 @@
   "first_seen": "2026-11-20T02:04:41+00:00",
   "stars": 3266
  },
+ "repo:xiaobin-rong/gtcrn": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 783
+ },
  "repo:xiaoyouchr/ghost-downloader-3": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 11927
@@ -9704,8 +10516,8 @@
   "stars": 501
  },
  "repo:xikhar/papercraft": {
-  "first_seen": "2026-11-25T09:19:23+00:00",
-  "stars": 530
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 1553
  },
  "repo:xikhar/persona": {
   "first_seen": "2026-11-26T02:04:21+00:00",
@@ -9871,6 +10683,10 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": 703
  },
+ "repo:zeabur/zeabur": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 756
+ },
  "repo:zed-industries/zed": {
   "first_seen": "2026-11-09T00:34:56+00:00",
   "stars": 94405
@@ -9906,6 +10722,10 @@
  "repo:ziguishian/mxpage": {
   "first_seen": "2026-11-13T07:27:30+00:00",
   "stars": 503
+ },
+ "repo:zillow/luminaire": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 810
  },
  "repo:zju-fast-lab/swarm-formation": {
   "first_seen": "2026-11-11T02:27:48+00:00",
@@ -9950,6 +10770,10 @@
  "repo:zxeb/dsh-purge": {
   "first_seen": "2026-11-19T02:03:48+00:00",
   "stars": 505
+ },
+ "repo:zzet/gortex": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": 2453
  },
  "url:http://hdl.handle.net/10362/207492": {
   "first_seen": "2026-11-20T02:04:41+00:00",
@@ -10627,6 +11451,10 @@
   "first_seen": "2026-11-10T02:24:08+00:00",
   "stars": null
  },
+ "url:https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "url:https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone": {
   "first_seen": "2026-11-20T02:04:41+00:00",
   "stars": null
@@ -10763,6 +11591,10 @@
   "first_seen": "2026-11-07T04:32:56+00:00",
   "stars": null
  },
+ "url:https://latent.space/p/ainews-inside-the-exploding-coding-data-market": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "url:https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia": {
   "first_seen": "2026-11-16T02:47:34+00:00",
   "stars": null
@@ -10825,6 +11657,10 @@
  },
  "url:https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai": {
   "first_seen": "2026-11-27T02:04:27+00:00",
+  "stars": null
+ },
+ "url:https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "url:https://latent.space/p/jev-revolution": {
@@ -11927,6 +12763,30 @@
   "first_seen": "2026-11-27T02:04:27+00:00",
   "stars": null
  },
+ "url:https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "url:https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "url:https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "url:https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "url:https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
+ "url:https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "url:https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it": {
   "first_seen": "2026-11-26T02:04:21+00:00",
   "stars": null
@@ -12189,6 +13049,10 @@
  },
  "url:https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": {
   "first_seen": "2026-11-25T09:19:23+00:00",
+  "stars": null
+ },
+ "url:https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  },
  "url:https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy": {
@@ -12499,8 +13363,16 @@
   "first_seen": "2026-11-25T09:19:23+00:00",
   "stars": null
  },
+ "url:https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
+  "stars": null
+ },
  "url:https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions": {
   "first_seen": "2026-11-26T02:04:21+00:00",
+  "stars": null
+ },
+ "url:https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": {
+  "first_seen": "2026-11-30T02:03:49+00:00",
   "stars": null
  }
 }
