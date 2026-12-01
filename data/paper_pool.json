@@ -2973,7 +2973,7 @@
    "authors": [
     "Xoshimova Dilobar Kuchkarovna"
    ],
-   "published": "2026-12-01T02:00:52.560697Z",
+   "published": "2026-12-01T17:41:48.925781Z",
    "tags": [
     "article"
    ],
@@ -3126,57 +3126,6 @@
    ],
    "links": {
     "OpenAlex": "https://openalex.org/W7223347161"
-   }
-  }
- },
- "arxiv:2611.02079": {
-  "first_seen": "2026-11-07",
-  "item": {
-   "key": "arxiv:2611.02079",
-   "source": "hf_papers",
-   "source_name": "HF Daily Papers",
-   "kind": "paper",
-   "title": "ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost",
-   "url": "https://arxiv.org/abs/2611.02079",
-   "summary": "Harness optimization can substantially improve LLM agents without modifying model weights, but existing methods primarily optimize response quality. Extending them to joint quality--cost optimization introduces a challenge: applying the deployment preference during intermediate updates can prematurely reject candidates that are valuable for later improvements. We introduce ParetoSaddler, which addresses this mismatch by separating intermediate candidate promotion from final deployment selection. At each iteration, an optimizer updates a parent harness to produce a candidate, and then compares the two over repeated executions and uses Bayesian bootstrap Pareto support to promote candidates showing credible progress in either quality or cost. Promoted candidates receive broader development evaluation and remain available as parents for later optimization steps. We evaluate ParetoSaddler on ClawMark and GAIA2 using domain-disjoint splits. On ClawMark, ParetoSaddler improves quality from 70.86\\% to 81.35\\% while reducing cost from \\1.17 to 1.01 per task; on GAIA2, it improves quality from 56.22\\% to 62.89\\% while reducing cost from \\0.78 to 0.45 per task. The Pareto-selected harnesses…",
-   "authors": [
-    "Xingzhi Qian",
-    "Sungho Park",
-    "Rongyuan Tan",
-    "Jianbo Yu",
-    "Jue Zhang",
-    "Lorenzo Cavallaro",
-    "Menglin Xia",
-    "Yanzhi Chen",
-    "Xinnuo Xu",
-    "Yu Kang",
-    "Xinran Zheng",
-    "Gagan Somashekar",
-    "Xuchao Zhang",
-    "Chetan Bansal",
-    "Qingwei Lin",
-    "Victor Rühle"
-   ],
-   "published": "2026-11-04T00:00:00Z",
-   "tags": [
-    "ParetoSaddler",
-    "harness optimization",
-    "LLM agents",
-    "Bayesian bootstrap",
-    "Pareto support",
-    "quality-cost optimization"
-   ],
-   "metrics": {
-    "upvotes": 22.0,
-    "comments": 4.0
-   },
-   "affiliations": [
-    "Microsoft"
-   ],
-   "links": {
-    "HF": "https://huggingface.co/papers/2611.02079",
-    "PDF": "https://arxiv.org/pdf/2611.02079",
-    "Project": "https://autosaddler-projectpage.github.io/ParetoSaddler/"
    }
   }
  },
@@ -3847,7 +3796,7 @@
    "metrics": {
     "upvotes": 19.0,
     "comments": 4.0,
-    "github_stars": 76.0
+    "github_stars": 77.0
    },
    "affiliations": [
     "Microsoft Research"
@@ -5062,7 +5011,7 @@
     "Mustafa Musa",
     "Raden  Nur Rachman Dzakiyullah"
    ],
-   "published": "2026-12-01T02:00:52.560697Z",
+   "published": "2026-12-01T17:41:48.925781Z",
    "tags": [
     "article"
    ],
@@ -5568,7 +5517,7 @@
    "metrics": {
     "upvotes": 51.0,
     "comments": 2.0,
-    "github_stars": 555.0,
+    "github_stars": 572.0,
     "citations": 11.0
    },
    "affiliations": [
@@ -7087,7 +7036,7 @@
    "metrics": {
     "upvotes": 37.0,
     "comments": 6.0,
-    "github_stars": 36.0
+    "github_stars": 37.0
    },
    "affiliations": [],
    "links": {
@@ -7232,14 +7181,18 @@
    "metrics": {
     "upvotes": 50.0,
     "comments": 2.0,
-    "github_stars": 92.0,
-    "citations": 0.0
+    "github_stars": 95.0,
+    "citations": 2.0
    },
    "affiliations": [
     "Chinese University of Hong Kong",
     "Hong Kong University of Science and Technology",
     "The Hong Kong University of Science and Technology (Guangzhou)",
-    "CUHK THU HKUST(GZ) Explore Academy , JD Project"
+    "Key Laboratory of Materials Modification by Laser, Ion and Electron Beams",
+    "Tsinghua University",
+    "CUHK THU HKUST(GZ) Explore Academy , JD Project",
+    "MMLab, CUHK",
+    "THU"
    ],
    "links": {
     "HF": "https://huggingface.co/papers/2611.03126",
@@ -7973,7 +7926,7 @@
    "metrics": {
     "upvotes": 14.0,
     "comments": 5.0,
-    "github_stars": 62.0
+    "github_stars": 65.0
    },
    "affiliations": [
     "Brown University"
@@ -8959,7 +8912,8 @@
     "National University of Computer and Emerging Sciences",
     "Assadig Abakr Technological University Dublin Dublin , Ireland",
     "Technological University Dublin Dublin , Ireland",
-    "National University of Computer and Emerging Science Karachi , Pakistan"
+    "National University of Computer and Emerging Science Karachi , Pakistan",
+    "Technological University Dublin, Dublin, Ireland"
    ],
    "links": {
     "PDF": "https://arxiv.org/pdf/2611.11013",
@@ -10381,7 +10335,7 @@
    "metrics": {
     "upvotes": 47.0,
     "comments": 4.0,
-    "github_stars": 261.0
+    "github_stars": 262.0
    },
    "affiliations": [
     "Renmin University of China"
@@ -10498,7 +10452,7 @@
    "metrics": {
     "upvotes": 29.0,
     "comments": 2.0,
-    "github_stars": 130.0
+    "github_stars": 131.0
    },
    "affiliations": [
     "beipo-ai"
@@ -11131,7 +11085,8 @@
    },
    "affiliations": [
     "University of Southern California",
-    "University of Southern California {yunzhewa"
+    "University of Southern California {yunzhewa",
+    "AWS Agentic AI"
    ],
    "links": {
     "HF": "https://huggingface.co/papers/2611.10439",
@@ -11178,7 +11133,7 @@
    "metrics": {
     "upvotes": 53.0,
     "comments": 10.0,
-    "github_stars": 60.0
+    "github_stars": 61.0
    },
    "affiliations": [
     "University of Washington"
@@ -12729,7 +12684,7 @@
    "published": "2026-11-10T00:00:00Z",
    "tags": [],
    "metrics": {
-    "upvotes": 28.0,
+    "upvotes": 21.0,
     "comments": 6.0,
     "github_stars": 111.0
    },
@@ -13992,7 +13947,9 @@
     "citations": 0.0
    },
    "affiliations": [
+    "University of Science and Technology of China",
     "Tsinghua University",
+    "Institute for AI Industry Research (AIR), Tsinghua University",
     "Equal contribution",
     "Institute for AI Industry Research (AIR) , Tsinghua University"
    ],
@@ -14465,40 +14422,6 @@
    "affiliations": [],
    "links": {
     "OpenAlex": "https://openalex.org/W7226060613"
-   }
-  }
- },
- "doi:10.62441/actainnovations.vi.3190": {
-  "first_seen": "2026-11-16",
-  "item": {
-   "key": "doi:10.62441/actainnovations.vi.3190",
-   "source": "openalex",
-   "source_name": "OpenAlex",
-   "kind": "paper",
-   "title": "AI-DRIVEN QUERY EXPANSION TECHNIQUES FOR ENHANCED SEARCH ENGINE PERFORMANCE",
-   "url": "https://doi.org/10.62441/actainnovations.vi.3190",
-   "summary": "With the rapid growth of digital data, searching and information retrieval is becoming increasingly complex. Traditional keyword-based search techniques can struggle with short, vague, and context-specific questions, providing limited or irrelevant answers. In this study, we propose an AI-driven paradigm for query expansion combining transformer-based contextual embedding and relevance-sensitive ranking to boost the effectiveness of search tasks. The proposed approach uses the idea of semantically related expansion phrases based on the contextual similarity and integrates them with the conventional TF-IDF or BM25 to attain equitable retrieval. The final step of end-of-user evaluation determines whether the attained outcomes are relevant to the applications of the user. The study also considers how the technology of AI-based query optimization is being utilized in eCommerce, finance, and flight data analysis systems. Such application proves that the usage of artificial intelligence, deep learning, and natural language processing enables the transformation of the information retrieval from the pure data-based technique into a more semantic one.",
-   "authors": [
-    "Bommina Venkata Rama  Rao",
-    "Geethanjali Thota",
-    "Rahul Reddy Gouravaram",
-    "Pulkit Swami",
-    "Abhinav Muley"
-   ],
-   "published": "2026-11-03T00:00:00Z",
-   "tags": [
-    "article"
-   ],
-   "metrics": {
-    "citations": 0.0
-   },
-   "affiliations": [
-    "St. Vincent Pallotti College of Engineering & Technology",
-    "Department of Computer Science and Engineering (Data Science) , St. Vincent Pallotti College of Engineering and Technol…",
-    "⁴ Senior Specialist , Data Sciences , Department of AI , LTM -LTI Mindtree , Delhi , India"
-   ],
-   "links": {
-    "OpenAlex": "https://openalex.org/W7225799514"
    }
   }
  },
@@ -15694,7 +15617,7 @@
    "metrics": {
     "upvotes": 48.0,
     "comments": 1.0,
-    "citations": 0.0
+    "citations": 1.0
    },
    "affiliations": [],
    "links": {
@@ -15773,7 +15696,9 @@
    },
    "affiliations": [
     "Harvard University",
-    "Constellation Institute"
+    "Anthropic (United States)",
+    "Constellation Institute",
+    "Anthropic"
    ],
    "links": {
     "HF": "https://huggingface.co/papers/2611.17820",
@@ -16510,7 +16435,7 @@
    "metrics": {
     "upvotes": 57.0,
     "comments": 4.0,
-    "github_stars": 3522.0,
+    "github_stars": 3525.0,
     "citations": 0.0
    },
    "affiliations": [],
@@ -16722,7 +16647,7 @@
    "metrics": {
     "upvotes": 173.0,
     "comments": 4.0,
-    "github_stars": 1719.0,
+    "github_stars": 1735.0,
     "citations": 1.0
    },
    "affiliations": [],
@@ -16894,10 +16819,13 @@
    },
    "affiliations": [
     "University of Science and Technology of China",
+    "Kuaishou (China)",
     "University of Science and Technology of China , China",
     "China",
     "RUIMING TANG",
-    "Unaffiliated , China DEFU LIAN * , University of Science and Technology of China , China"
+    "Kuaishou, China",
+    "Unaffiliated , China DEFU LIAN * , University of Science and Technology of China , China",
+    "Unaffiliated, China"
    ],
    "links": {
     "PDF": "https://arxiv.org/pdf/2611.19742",
@@ -17779,7 +17707,7 @@
     "requirement tracking"
    ],
    "metrics": {
-    "upvotes": 53.0,
+    "upvotes": 54.0,
     "comments": 4.0,
     "github_stars": 17.0
    },
@@ -18457,7 +18385,7 @@
    "metrics": {
     "upvotes": 16.0,
     "comments": 2.0,
-    "github_stars": 5.0
+    "github_stars": 6.0
    },
    "affiliations": [
     "IQuest"
@@ -20040,7 +19968,7 @@
    "published": "2026-11-18T00:00:00Z",
    "tags": [],
    "metrics": {
-    "upvotes": 172.0,
+    "upvotes": 161.0,
     "comments": 3.0
    },
    "affiliations": [
@@ -20154,7 +20082,7 @@
    "metrics": {
     "upvotes": 16.0,
     "comments": 2.0,
-    "github_stars": 68.0
+    "github_stars": 76.0
    },
    "affiliations": [
     "agentscope-ai"
@@ -20320,7 +20248,7 @@
     "Omar El Aalouche",
     "Fayçal Messaoudi"
    ],
-   "published": "2026-12-01T02:00:52.560697Z",
+   "published": "2026-12-01T17:41:48.925781Z",
    "tags": [
     "review"
    ],
@@ -20580,8 +20508,14 @@
     "citations": 0.0
    },
    "affiliations": [
+    "University of Crete",
+    "Karolinska Institutet",
+    "University Hospital of Heraklion",
     "Artificial Intelligence and Translational Imaging (ATI) Lab , Department of Radiology",
-    "Division of Radiology"
+    "Division of Radiology",
+    "Artificial Intelligence and Translational Imaging (ATI) Lab, Department of Radiology, School of Medicine, University of…",
+    "Division of Radiology, Department of Clinical Science Intervention and Technology (CLINTEC), Karolinska Institute, Hudd…",
+    "Department of Medical Imaging, University Hospital of Heraklion, Crete, Greece"
    ],
    "links": {
     "HF": "https://huggingface.co/papers/2611.21053",
@@ -20736,60 +20670,6 @@
    }
   }
  },
- "arxiv:2609.27953": {
-  "first_seen": "2026-11-24",
-  "item": {
-   "key": "arxiv:2609.27953",
-   "source": "openalex",
-   "source_name": "OpenAlex",
-   "kind": "paper",
-   "title": "The Recall Ceiling of LLM Recommendation Reranking",
-   "url": "https://arxiv.org/abs/2609.27953",
-   "summary": "Some LLM-based recommendation rerankers are evaluated under an oracle protocol that guarantees the ground-truth item is present in the scored set, either by injecting it into the candidate list or by scoring it against sampled negatives. We show that this protocol overestimates realistic performance by 92-95% in NDCG@10 across three primary Amazon datasets, so oracle results do not transfer to deployment. The root cause is a recall ceiling: realistic retrieval covers only 2-19% of relevant items at K=100 across eight datasets in three domains (Amazon products, MovieLens movies, MIND news), placing a deterministic upper bound on any closed-candidate reranker's top-k NDCG (Theorem 1, E[NDCG@k] <= Recall@|W_pi| under LOO evaluation, where W_pi is the reranker's own candidate window). Under realistic retrieval, every optimisation strategy we tested fails to produce a statistically significant improvement over the CF baseline on our primary Amazon datasets: prompt engineering, model scaling across a 168x parameter range, sequential models, three supervised neural rerankers (LambdaMART, RankNet, MLP) under a disjoint train/eval user split, a LoRA-fine-tuned LLaMA-3.2-3B reranker, and a …",
-   "authors": [
-    "Zhaohui Wang"
-   ],
-   "published": "2026-11-06T00:00:00Z",
-   "tags": [
-    "conference-paper"
-   ],
-   "metrics": {
-    "citations": 1.0
-   },
-   "affiliations": [
-    "University of Southern California",
-    "University of Southern California,Viterbi School of Engineering, Los Angeles, CA, USA"
-   ],
-   "links": {
-    "PDF": "https://arxiv.org/pdf/2609.27953",
-    "OpenAlex": "https://openalex.org/W7214191998"
-   }
-  }
- },
- "doi:10.83842/recommendesysopt": {
-  "first_seen": "2026-11-24",
-  "item": {
-   "key": "doi:10.83842/recommendesysopt",
-   "source": "openalex",
-   "source_name": "OpenAlex",
-   "kind": "paper",
-   "title": "Recommender Systems Optimisation",
-   "url": "https://doi.org/10.83842/recommendesysopt",
-   "summary": "",
-   "authors": [],
-   "published": "2026-11-22T00:00:00Z",
-   "tags": [
-    "paratext"
-   ],
-   "metrics": {
-    "citations": 0.0
-   },
-   "affiliations": [],
-   "links": {
-    "OpenAlex": "https://openalex.org/W7238247519"
-   }
-  }
- },
  "doi:10.83842/recommendesysedg": {
   "first_seen": "2026-11-24",
   "item": {
@@ -20828,7 +20708,7 @@
     "Sarkawt Ali Ahmed Al-Dawoodii",
     "Veronika Svatošová"
    ],
-   "published": "2026-12-01T02:00:52.560697Z",
+   "published": "2026-12-01T17:41:48.925781Z",
    "tags": [
     "article"
    ],
@@ -21842,7 +21722,8 @@
     "citations": 0.0
    },
    "affiliations": [
-    "Machine Learning for Systems Workshop at NeurIPS 2026 , Sydney , Australia"
+    "Machine Learning for Systems Workshop at NeurIPS 2026 , Sydney , Australia",
+    "Meta"
    ],
    "links": {
     "PDF": "https://arxiv.org/pdf/2611.25288",
@@ -21977,7 +21858,7 @@
    "metrics": {
     "upvotes": 108.0,
     "comments": 2.0,
-    "github_stars": 80.0
+    "github_stars": 81.0
    },
    "affiliations": [
     "MMLab@NTU"
@@ -22990,9 +22871,9 @@
     "Abstraction Fusion"
    ],
    "metrics": {
-    "upvotes": 19.0,
+    "upvotes": 20.0,
     "comments": 3.0,
-    "github_stars": 4.0
+    "github_stars": 5.0
    },
    "affiliations": [
     "KAIST AI"
@@ -23594,7 +23475,7 @@
    "metrics": {
     "upvotes": 5.0,
     "comments": 3.0,
-    "github_stars": 8.0
+    "github_stars": 9.0
    },
    "affiliations": [
     "University of Central Florida"
@@ -23671,7 +23552,7 @@
     "no-rule control"
    ],
    "metrics": {
-    "upvotes": 19.0,
+    "upvotes": 20.0,
     "comments": 2.0,
     "github_stars": 15.0,
     "citations": 0.0
@@ -23921,9 +23802,9 @@
    "published": "2026-11-24T00:00:00Z",
    "tags": [],
    "metrics": {
-    "upvotes": 35.0,
+    "upvotes": 15.0,
     "comments": 3.0,
-    "github_stars": 736.0
+    "github_stars": 740.0
    },
    "affiliations": [
     "UCLA NLP"
@@ -25438,9 +25319,9 @@
    "published": "2026-11-27T00:00:00Z",
    "tags": [],
    "metrics": {
-    "upvotes": 10.0,
+    "upvotes": 16.0,
     "comments": 9.0,
-    "github_stars": 3.0
+    "github_stars": 5.0
    },
    "affiliations": [
     "National University of Singapore"
@@ -25517,7 +25398,7 @@
    "metrics": {
     "upvotes": 18.0,
     "comments": 5.0,
-    "github_stars": 2365.0
+    "github_stars": 2367.0
    },
    "affiliations": [
     "NVIDIA"
@@ -26020,8 +25901,8 @@
   "first_seen": "2026-12-01",
   "item": {
    "key": "arxiv:2611.36008",
-   "source": "arxiv",
-   "source_name": "arXiv",
+   "source": "openalex",
+   "source_name": "OpenAlex",
    "kind": "paper",
    "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
    "url": "https://arxiv.org/abs/2611.36008",
@@ -26033,15 +25914,24 @@
     "Hongzhi Yin",
     "Shane Culpepper"
    ],
-   "published": "2026-11-30T05:00:00Z",
+   "published": "2026-11-26T00:00:00Z",
    "tags": [
-    "cs.IR",
-    "cs.LG"
+    "preprint"
    ],
-   "metrics": {},
-   "affiliations": [],
+   "metrics": {
+    "citations": 0.0
+   },
+   "affiliations": [
+    "Griffith University",
+    "Chongqing University",
+    "The University of Queensland",
+    "Griffith University Brisbane , Australia",
+    "Chongqing University Chongqing , China",
+    "The University of Queensland Brisbane , Australia"
+   ],
    "links": {
-    "PDF": "https://arxiv.org/pdf/2611.36008"
+    "PDF": "https://arxiv.org/pdf/2611.36008",
+    "OpenAlex": "https://openalex.org/W7241657045"
    }
   }
  },
@@ -26603,6 +26493,1191 @@
    "affiliations": [],
    "links": {
     "PDF": "https://arxiv.org/pdf/2611.35768"
+   }
+  }
+ },
+ "arxiv:2611.39650": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39650",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API",
+   "url": "https://arxiv.org/abs/2611.39650",
+   "summary": "Given a print design and a photograph of a person, a general-purpose image generation API can render try-on images of a specified garment, angle and environment without training. Views generated independently, however, show different garments (length, neckline, cuffs, print placement), and per-image quality scoring does not notice. We present three training-free contributions. (1) Garment specification with a front-view reference: the garment shape is fixed in text and the side view is generated from the front view. On 12 combinations of six persons and six designs, front\\u2013side pairs with four consistent attributes rose from 1/12 to 12/12 (one-sided McNemar p < 0.001). (2) Edit-based recoloring of one fixed reference sheet: in a hierarchical pipeline, a single four-view reference is generated once and the fabric color is changed by a final edit instead of regenerating the reference. The print-size spread across five colors fell from 11.6% to 0.6%, and on the 12 combinations it was 0.4% vs. 12.7% (median), although only with a measure chosen after the pre-registered one failed for most designs. (3) A consistency gate that reads garment attributes from each image independently a…",
+   "authors": [
+    "Xinxiao Li",
+    "Eisei Nakahara"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39650"
+   }
+  }
+ },
+ "arxiv:2611.41084": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41084",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+   "url": "https://arxiv.org/abs/2611.41084",
+   "summary": "Large language models (LLMs) have spurred interest in generative recommenders that use item descriptions alongside interaction histories to predict what a user will choose next. Generative recommenders retrieve items by predicting semantic identifiers (SIDs) one symbol at a time. Users who reach the same SID prefix face the same catalog-valid continuations, yet their histories can favor different subtrees. An observed item's path supplies a ranking signal only at prefixes with competing continuations. We propose Jev-GR, which encodes a user's historical SIDs, their corresponding item descriptions, and the current prefix with a Qwen backbone and an OpenJev-initialized adapter. A depth-specific projection scores the valid next symbols from one shared prefix state. Supervised fine-tuning averages each target's loss over its branching positions, and beam search ranks unseen items by the cumulative log probabilities of their paths. On the Amazon Industrial and Scientific and Tools and Home Improvement (5-core) datasets, Jev-GR achieves Recall@20 of 0.0893 and 0.0453, respectively, compared with 0.0721 and 0.0349 for the strongest baseline on each dataset. Ablation study shows that Reca…",
+   "authors": [
+    "Jingyu Li",
+    "Chenhao He",
+    "Qiuyi Xin",
+    "Pengcheng Zhang"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.IR",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41084"
+   }
+  }
+ },
+ "arxiv:2611.39930": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39930",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Unified Slate and Top-k User Modeling Under the Mixed Multinomial Logit Model",
+   "url": "https://arxiv.org/abs/2611.39930",
+   "summary": "When users can choose only one of multiple recommended items, items compete with one another. Existing top-k recommendation methods ignore this competition, producing monotone recommendation lists that under-perform at drawing user engagement. Existing slate recommendation methods require complex architectures that are incompatible with top-k recommendation, rendering building and maintaining these systems expensive, especially when top-k tasks need to be served simultaneously. In this paper, we propose employing the mixed multinomial logit model (MXL) as a light-weight alternative that can perform both tasks. Similar to multi-embedding methods, the MXL learns the importance of different user needs and substitutes. Its generalistic and theoretically grounded framework can explain both top-k and slate choice behaviour. We derive an implementation of the MXL that is compatible with common matrix factorization-based recommendation models and evaluate it on synthetic and real-world data. We find that the MXL matches and even succeeds baselines on top-k recommendation tasks while producing more relevant and more diverse slates, making it a promising candidate for unifying relevance and…",
+   "authors": [
+    "Thorsten Krause",
+    "Harrie Oosterhuis"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.IR"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39930"
+   }
+  }
+ },
+ "arxiv:2611.41685": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41685",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+   "url": "https://arxiv.org/abs/2611.41685",
+   "summary": "LLM agents are increasingly asked to carry out professional work rather than answer questions about it. Real assignments often require agents to continue existing work under evolving requirements and coordinate information across heterogeneous resources. Existing benchmarks capture these demands only partially, leaving the limitations of current agents insufficiently understood. We characterize six cowork challenges along temporal and spatial axes: work continuation, long-horizon execution, dynamic adaptation, requirement discovery, cross-resource dependency, and multimodal grounding. We present FrontierCowork, a benchmark of 120 tasks spanning office documents, communication, research, engineering, business operations, and media design. Each task is constructed from expert requirements and authentic materials and requires a usable professional deliverable, such as a working spreadsheet or an editable design project. Reproducible environments and validated scoring procedures support consistent comparisons across systems, with hidden verifiers assessing deliverables and independent model-based review reserved for qualities that cannot be checked programmatically. Across ten frontie…",
+   "authors": [
+    "Zheng Jiang",
+    "Fang Niu",
+    "Yong Yan",
+    "Fangzhou Xiong",
+    "Xinjie Lin",
+    "Yuzhao Peng",
+    "Deyao Hong",
+    "Houde Qian",
+    "Huan-ang Gao",
+    "Lifeng Sun"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CL"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41685"
+   }
+  }
+ },
+ "arxiv:2611.39730": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39730",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
+   "url": "https://arxiv.org/abs/2611.39730",
+   "summary": "LLM-based recommendation agents have demonstrated considerable potential in understanding user preferences and supporting personalized decision-making. However, existing approaches primarily rely on instance-specific interaction contexts or case-level external memory for preference modeling. While useful, such information is often redundant and context-bound, providing limited reusable guidance for preference interpretation and candidate comparison. To address this limitation, we propose CRAFTS (Candidate-Ranking Agent with Feedback-Refined Transferable Skills), a framework that abstracts recurring patterns of preference judgment and candidate comparison from historical recommendation experiences into transferable decision skills. Given a new recommendation instance, CRAFTS retrieves the skills most relevant to its interaction context. To bridge the gap between skill retrieval and effective skill use, CRAFTS introduces skill-guided trajectory supervision. Specifically, a high-capacity teacher model generates recommendation trajectories that demonstrate when and how to apply the retrieved skills. These trajectories supervise a lightweight recommendation agent to selectively integra…",
+   "authors": [
+    "Jiayin Feng",
+    "Min Gao",
+    "Zongwei Wang",
+    "Bincheng Gu",
+    "Junliang Yu"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.IR"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39730"
+   }
+  }
+ },
+ "arxiv:2611.40294": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40294",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
+   "url": "https://arxiv.org/abs/2611.40294",
+   "summary": "Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve candidates and gather evidence for reranking. However, reliance on externally retrieved candidates and review evidence introduces two distinct failure modes in the retrieve-then-rerank pipeline: limited candidate exposure at retrieval and susceptibility to review-text manipulation during reranking. To systematically investigate these issues, we construct an Agentic Recommender Systems Benchmark, ARSBench, demonstrating that retrieval-stage diversity deficits constrain downstream brand and feature coverage, while injected attribute-free subjective text can manipulate product rankings. To address these issues, we propose Antidote, a defense harness designed for agentic recommender systems. It employs a Forage module to probe locally underrepresented features and broaden candidate exposure, alongside a Sieve module that consolidates attribute-grounded claims to limit evidence-volume amplification during reranking. Extensive experiments across a vanilla LLM and four agentic recommenders show that Antidote imp…",
+   "authors": [
+    "Hongru Hou",
+    "Denghui Geng",
+    "Jinhui Huang",
+    "Zixi Liu",
+    "Zhitao Yin",
+    "Tiehua Mei",
+    "Weiyuan Li",
+    "Ao Xu",
+    "Hengrui Chen",
+    "Ganlin Xu",
+    "Jiaqing Liang",
+    "Deqing Yang"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.IR",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40294"
+   }
+  }
+ },
+ "arxiv:2611.41302": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41302",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Evaluating Customer Simulators: How Well Do They Mimic Humans?",
+   "url": "https://arxiv.org/abs/2611.41302",
+   "summary": "We study the ability of fine-tuned small language models (SLMs) to simulate both realistic customer turns and entire conversations in a technical support messaging setting. To this end, we conduct experiments on a real customer-assistant conversations dataset, training SLM-based simulators from different families. We evaluate the simulators at both the turn and conversation levels, via a variety of metrics: Classifier Two-Sample Test (C2ST), text-generation metrics, LLM-as-a-judge and human evaluation of coherence and realism. We find that fine-tuned SLMs ($\\le$1B parameters) are able to mimic real customer conversations better than \\textit{gpt-4o-mini}, in particular, \\textit{Qwen2.5-0.5B-Instruct} outperforms all the others in terms of realism according to C2ST metrics and human annotators. Interestingly, Transformer-based C2ST aligns reasonably well with human judgement in this setting, yielding the same top- and bottom-ranked models. However, identifying relevant and reliable metrics for evaluating simulators is still challenging.",
+   "authors": [
+    "Morgan Veyret",
+    "Quentin Brabant",
+    "G. Charbel N. Kindji",
+    "Lina Rojas-Barahona"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CL",
+    "cs.HC"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41302"
+   }
+  }
+ },
+ "arxiv:2611.38501": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38501",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects",
+   "url": "https://arxiv.org/abs/2611.38501",
+   "summary": "Recursive self-improvement of AI agents is usually studied as open-ended self-rewriting scored by a benchmark. We study a bounded form in production: an LLM software factory that turns its failures into written rules, carries them across projects, and changes its own scripts only through proposals a human approves. Across 6 repositories it accumulated 104 rules, ported 123 copies between repositories and received 96 improvement proposals. We tested four claims against tests fixed in advance. No ported rule recorded a recurrence in its new repository, while 5 of 104 rules recorded one where they were written: weak, self-reported support for transfer. Rules that named a mechanical check recurred at least as often as prose rules; a short Poisson model shows how this comparison can be confounded by how often the guarded failure occurs. The deterministic gates guarding the loop had defects their own harness missed: of 10 gate defects, the harness found 0 and an independent second agent found 8. Proposals per delivered task, our proxy for human load, did not fall: they went from 0.40 to 1.50 across 4 project-to-project steps. The same loop built a non-software pipeline, the one that wro…",
+   "authors": [
+    "Qiyu Zhang"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38501"
+   }
+  }
+ },
+ "arxiv:2611.39088": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39088",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows",
+   "url": "https://arxiv.org/abs/2611.39088",
+   "summary": "Repeated planning and verification make LLM agent workflows costly in inference tokens, even for judgments with few possible answers. Jev, a specialized System One model, can handle such judgments to reduce the host's reasoning burden. Existing application-specific studies leave unclear when delegation benefits different hosts and workflows. We organize ten high-level decision functions and evaluate delegation at selected points across six host LLMs on OfficeQA Pro, ALFWorld, and SpreadsheetBench. \\textbf{Jev can narrow capability gaps, but delegation gains depend on the host and workflow.} The same decision can help one host and hurt another, and its effect can reverse across workflows. Even when delegation helps, adding more decisions may not improve performance or save host tokens. These gains may also come from workflow changes rather than Jev's judgments. The key is therefore to choose which decisions Jev should make for each host and workflow. Code is available at https://github.com/0xCavaliers/Jev_Workflow.",
+   "authors": [
+    "Tongxi Wu",
+    "Kai Chen",
+    "Yukun Wang",
+    "Xinfeng Li",
+    "Yanqi Bao",
+    "Yang Gao"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CL",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39088"
+   }
+  }
+ },
+ "arxiv:2611.41691": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41691",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+   "url": "https://arxiv.org/abs/2611.41691",
+   "summary": "Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring pipeline, how they fail, and what they cost. We present a process-agnostic evaluation harness that wraps a fixed monitoring model in a tool interface and grades answers by exact match against a reference computed from that model, so that failures are attributed to the agent's orchestration rather than to its tools, without a human or model judge. We demonstrate the harness on an ultrasonic metal welding pipeline that classifies tool condition (a maintenance decision) and surface condition (a factor in quality control) from multi-sensor signals, benchmarking six API-hosted LLM agents from two vendors in July 2026 on batch-level tasks such as selecting the most worn cycle and finding the first non-nominal cycle. Correctness on the six tasks ranged from 39% to 100% across models. In a trace-level audit of 72 attempts, all 15 failures arose in orchestration, through incomplete cohort coverage, answers naming the first listed cycle after all cycles were loaded at once, or fabricated argume…",
+   "authors": [
+    "Olabode Ajenifujah",
+    "Zhiqiao Dong",
+    "Baris Erol",
+    "Hassan Ghassemi-Armaki",
+    "Alp Ozdemir",
+    "Jorge F. Arinez",
+    "Jeffrey A. Abell",
+    "Chenhui Shao"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI",
+    "cs.CL"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41691"
+   }
+  }
+ },
+ "arxiv:2611.39662": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39662",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Agent Skills Under Change: A Lifecycle Benchmark and Coordinate-Guided Updates",
+   "url": "https://arxiv.org/abs/2611.39662",
+   "summary": "As agents accumulate reusable Skills, their capabilities depend on artifacts that must evolve with changing facts, tools, and policies. Yet an update that fixes today's failure can silently break working behavior and propagate errors into future tasks. We introduce LifecycleSkillBench, a lifecycle evaluation protocol and development benchmark that pairs reproducible environmental changes with affected and protected tasks and tracks recovery, retention, and error propagation across updates. We also propose CoordinateClosure, a coordinate-guided update framework spanning four dimensions: facts, interfaces, execution boundaries, and policies. It localizes edits, checks dependencies, and combines public repair feedback with execution replay to decide whether to adopt an update. In controlled development experiments with matched public inputs, model-call schedules, and output caps, coordinate-structured patches improve first-pass state-check acceptance from 68.8% to 98.4% for Qwen3.7-Plus and from 76.6% to 85.9% for GLM-5.2. In a separate study of four 16-step maintenance streams, the complete controller, including repair and checkpoint restoration, preserves the expected state in 64/6…",
+   "authors": [
+    "Wei Yuan",
+    "Qianghuai Jia",
+    "Guanhua Chen",
+    "Piji Li",
+    "Longyue Wang",
+    "Zhao Xu",
+    "Weihua Luo"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39662"
+   }
+  }
+ },
+ "arxiv:2611.40322": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40322",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Scaffold, Fill, Verify: An Industrial Experience Report on Agentic Generation of Integration Pipelines",
+   "url": "https://arxiv.org/abs/2611.40322",
+   "summary": "A common design for agentic generators of executable artifacts lets one agent write the whole artifact and then loop over validation, testing and repair. We report on replacing that design in the production pipeline builder of an enterprise integration platform, whose pipelines are written in a proprietary JSON-based domain-specific language. In the scaffolded builder that replaced it, one strong-model call plans the control-flow skeleton, and deterministic passes fix its shape. Small-model calls then fill each step in parallel. The platform validator and a mocked execution in the real engine drive a correction loop that routes each error to the step that caused it. We compared the two builders in two campaigns three weeks apart, with one acceptance criterion for both. In both campaigns the scaffolded builder cost less and built faster; on cases used during development its cost per case was 49.3% lower in the first campaign and 74.2% lower in the second, and its build time 41.0% and 61.9% shorter. It also passed more often in the first campaign (once validator false positives were discounted for both builders); by the second, with both builders near the ceiling, the gap was no lon…",
+   "authors": [
+    "Luciano Lucindo Chaves",
+    "Renan Novais",
+    "Pablo Calvache"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.SE",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40322"
+   }
+  }
+ },
+ "arxiv:2611.39717": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39717",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
+   "url": "https://arxiv.org/abs/2611.39717",
+   "summary": "While LLM-based coding agents have advanced to repository-scale engineering, existing benchmarks predominantly focus on software maintenance, overlooking the foundational capability of system construction. We introduce CSBench, a benchmark evaluating project-level Spec-to-Code implementation across core computer science domains (e.g., OS, compilers, databases). CSBench features 100 expert-curated tasks from top-tier university assignments within containerized environments. Evaluating 9 state-of-the-art LLMs reveals a stark performance disparity: even the strongest model, GPT-5.2, achieves 94.44% on Machine Learning tasks but only 34.78% on the broad System category. Our analysis highlights persistent challenges in systemic reasoning and construction knowledge. Agents often stop before completing all requirements or fail to use execution feedback to identify and fix underlying problems. These findings motivate CSBench as a testbed for evaluating and improving system construction capabilities, advancing autonomous agents toward deep computer science mastery.",
+   "authors": [
+    "Hongli Yu",
+    "Huang-ang Gao",
+    "Botian Wang",
+    "Hanlin Wu",
+    "YiFei Wang",
+    "Daoguang Zan",
+    "Anni Huang",
+    "Weinan Dai",
+    "Qiying Yu",
+    "Jiaze Chen",
+    "Wei-Ying Ma",
+    "Ya-Qin Zhang",
+    "Jingjing Liu",
+    "Mingxuan Wang",
+    "Hao Zhou"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI",
+    "cs.SE"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39717"
+   }
+  }
+ },
+ "url:https://ijmec.org.in/index.php/ijmec/article/view/231": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "url:https://ijmec.org.in/index.php/ijmec/article/view/231",
+   "source": "openalex",
+   "source_name": "OpenAlex",
+   "kind": "paper",
+   "title": "Consumer Decision-Making in the Digital Age: Analysing Preferences and Satisfaction toward E-Commerce Websites",
+   "url": "https://ijmec.org.in/index.php/ijmec/article/view/231",
+   "summary": "The rapid digitalization of commerce has transformed consumer behaviour and decision-making, positioning e-commerce websites as essential platforms in the marketplace for purchasing both durable and non-durable goods. This study examines consumer awareness, preferences, and satisfaction toward e-commerce websites among 1,001 respondents in Ahmedabad City, of whom 758 actively engage in online shopping. Using cluster analysis, factor analysis, and discriminant analysis, the study identifies six distinct consumer segments and extracts five key determinants of website preference: Product Information, Services Offered, Promotions and Campaigns, Recommendations, and Company Information. The findings reveal that Amazon is the most recognized and preferred e-commerce platform due to its reliability, secure payment systems, and strong brand image. Further, After-Sales Service emerged as the most significant factor influencing overall consumer satisfaction. The study offers valuable insights for marketers by emphasizing the importance of segmentation, personalization, transparency, and service excellence in enhancing consumer satisfaction, loyalty, and long-term competitive advantage.",
+   "authors": [
+    "Shivani Shah",
+    "Komal Raval"
+   ],
+   "published": "2026-11-02T00:00:00Z",
+   "tags": [
+    "article"
+   ],
+   "metrics": {
+    "citations": 0.0
+   },
+   "affiliations": [
+    "Gujarat University",
+    "St Xavier’s College",
+    "St. Xavier's College (Autonomous), Gujarat University, Ahmedabad",
+    "Department of Commerce , Som-Lalit College of Commerce , Gujarat University , Ahmedabad"
+   ],
+   "links": {
+    "OpenAlex": "https://openalex.org/W7225265733"
+   }
+  }
+ },
+ "arxiv:2611.38629": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38629",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+   "url": "https://arxiv.org/abs/2611.38629",
+   "summary": "LLM-powered agents execute tasks through interdependent LLM calls interleaved with tool executions, making end-to-end Job Completion Time (JCT) a central serving objective. Our measurements reveal that the dominant LLM inference bottleneck shifts from decoding latency at low concurrency to queueing delay at high concurrency. Speculative Decoding (SD) accelerates decoding but may degrade performance under heavy load. Dynamic arrivals and intermittent tool executions cause batch-size fluctuations in online agent serving. Existing Adaptive Speculative Decoding (ASD) approaches rely on reactive feedback, incur overhead when speculation is disabled, and offer limited upper-layer control. Agent-level scheduling mitigates queueing delays but overlooks the load-dependent effectiveness of SD. Our key insight is that prioritizing tasks with fewer remaining LLM requests reduces queueing delays and shortens high-batch periods, creating additional SD opportunities. We present JS$^2$, a bottleneck-aware LLM serving system that jointly optimizes SD and agent-level scheduling. JS$^2$ enables externally controllable, iteration-level switching between native SD and non-SD paths using separate CUDA …",
+   "authors": [
+    "Zijian Wen",
+    "Liangkun Chen",
+    "Jiamin Cao",
+    "Ennan Zhai",
+    "Songjun Huang",
+    "Xu Chen",
+    "Xiaoxi Zhang"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38629"
+   }
+  }
+ },
+ "arxiv:2611.38972": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38972",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+   "url": "https://arxiv.org/abs/2611.38972",
+   "summary": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing different ways of organizing external work. Understanding tool agents requires relating these behaviors to what their interactions accomplish. We introduce TAE-Bench, a multimodal benchmark with 191 tasks for evaluating final correctness alongside evidence acquisition in long-horizon tasks. Models operate through a shared base harness and tool environment, controlling variation across agent frameworks. Each task has an evidence graph linking facts, intermediate results, and required states, with executable predicates recognizing evidence across alternative tool sequences. Our evaluation of 27 frontier models separates capability, family-associated tool preferences, and execution organization. Models from the same company use more similar tool combinations on jointly solved tasks, while variants within a family can organize calls very differently. Higher-performing variants usually reduce calls and unmatched intermediate work without adopting a universal batching strategy…",
+   "authors": [
+    "Yu Liu",
+    "Yuedong Tan",
+    "Zhilin Liu",
+    "Zhiwei Yang",
+    "Zheyuan Deng",
+    "Hanqi Feng",
+    "Wenxiao Zhang",
+    "Kunyu Peng",
+    "Radu Timofte",
+    "Youxing LI",
+    "Zixiang Peng",
+    "Di Wen",
+    "Junwei Zheng",
+    "Ruiping Liu",
+    "Yufan Chen",
+    "Guobin Zhao",
+    "Minheng Wu",
+    "Wenhao Guo",
+    "Zhiyuan Ma",
+    "Weitong Kong",
+    "Ruodi Zhang",
+    "Haiwen Sun",
+    "Jiazhen Meng",
+    "Qingshuo Lyu",
+    "Yanjing Li",
+    "Tingli Qian",
+    "Xuan Qi",
+    "Chenhao Zhang",
+    "Xiuwen Xi",
+    "Shaojie Zhang",
+    "Pei Fu",
+    "Jin B. Hong",
+    "Yanbing Liu",
+    "Jian Luan",
+    "Barnabas Poczos",
+    "Li Erran Li"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38972"
+   }
+  }
+ },
+ "arxiv:2611.41434": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41434",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+   "url": "https://arxiv.org/abs/2611.41434",
+   "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (\\emph{e.g.,} GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are open…",
+   "authors": [
+    "Dongrui Liu",
+    "Qingyu Liu",
+    "Tianyi Zhou",
+    "Donghang Duan",
+    "Yilian Shi",
+    "Qinghua Mao",
+    "Yu Li",
+    "Xinhao Li",
+    "Haoyu Wang",
+    "Dadi Guo",
+    "Zhonghao Yang",
+    "Jiachen Ma",
+    "Peng Huang",
+    "Xingbang He",
+    "Ruiyang Qin",
+    "Peng Wang",
+    "Leitao Yuan",
+    "Yuejin Xie",
+    "Jinchen He",
+    "Ning Wu",
+    "Junfeng Fang",
+    "Yueming Lyu",
+    "Wen Shen",
+    "Wenjie Wang",
+    "Le Yang",
+    "Qiaosheng Zhang",
+    "Xiang Wang",
+    "Bo Zhang",
+    "Mingjie Li",
+    "Yinpeng Dong",
+    "Zhuosheng Zhang",
+    "Zhongjie Ba",
+    "Shangding Gu",
+    "Jie Zhang",
+    "Na Zou",
+    "Tianhang Zheng",
+    "Quanshi Zhang",
+    "Xingjun Ma",
+    "Hui Xue",
+    "Xiangnan He",
+    "Xia Hu"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CR",
+    "cs.CV",
+    "cs.LG"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41434"
+   }
+  }
+ },
+ "arxiv:2611.31098": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.31098",
+   "source": "hf_papers",
+   "source_name": "HF Daily Papers",
+   "kind": "paper",
+   "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+   "url": "https://arxiv.org/abs/2611.31098",
+   "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and succ…",
+   "authors": [
+    "Jinzhong Gu",
+    "Jiakai Chen",
+    "Xinyi Cao",
+    "Yan Shen",
+    "Hangke Sui",
+    "Shutian Zheng",
+    "Xiang Xiao",
+    "Haoran Lu",
+    "Fan Xu",
+    "Lu Shi",
+    "Daochen Shi",
+    "Ruihua Zhang",
+    "Wei Zhan",
+    "Masayoshi Tomizuka",
+    "Ruihai Wu"
+   ],
+   "published": "2026-12-01T00:00:00Z",
+   "tags": [
+    "Real2Sim2Real",
+    "Real2Worlds2Real",
+    "robot manipulation learning",
+    "self-improving agentic framework",
+    "scalable simulation-world construction",
+    "digital twins",
+    "digital cousins",
+    "tool-orchestration harness",
+    "policy learning",
+    "simulation rollout feedback"
+   ],
+   "metrics": {
+    "upvotes": 19.0,
+    "comments": 1.0,
+    "github_stars": 156.0
+   },
+   "affiliations": [
+    "NVIDIA"
+   ],
+   "links": {
+    "HF": "https://huggingface.co/papers/2611.31098",
+    "PDF": "https://arxiv.org/pdf/2611.31098",
+    "Code": "https://github.com/real2worlds2real/real2worlds2real",
+    "Project": "https://real2worlds2real.github.io"
+   }
+  }
+ },
+ "arxiv:2611.38028": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38028",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+   "url": "https://arxiv.org/abs/2611.38028",
+   "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision fixes. We present TERZI, a generative framework that reconstructs decomposable 3D garment meshes conditioned on a given parametric body model and on garment appearance extracted from a single image. Two body-conditioned flow-matching transformers, operating in a sparse structured 3D latent space, first predict the cells the garment occupies, then the surface geometry inside them. The garments are separate from the conditioning body by construction, and image masks select an individual garment or the complete outfit. The image determines which garment is generated, and the body determines its pose and shape. With the body estimated from the image, the model reconstructs the garment; with a different body, the same model generates the garment directly in the new pose or body shape, without skinning or simulation. A differentiable penetration penalty between the decoded garment surface and the conditioning body …",
+   "authors": [
+    "Emirhan Bilgic",
+    "Riza Alp Guler"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CV",
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38028"
+   }
+  }
+ },
+ "arxiv:2611.39259": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39259",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain",
+   "url": "https://arxiv.org/abs/2611.39259",
+   "summary": "Large language model (LLM) agents are increasingly studied as supply chain ordering agents. However, it is not known how these agents respond to a probabilistic warning of an exceptional event such as a typhoon. We test them in a four-echelon beer-game supply chain with an import port, under a typhoon warning revised as the storm approaches. Port suspension and recovery are based on a statistical analysis of past typhoon tracks and daily ship arrivals. An order-up-to policy and an ordering rule estimated from human beer-game players serve as the benchmarks. In the benchmarks, the importer gains a little by stocking up slightly. Facing the same warnings, however, the LLM agents order up to about four times as many extra units as a benchmark chain whose buffer equals the expected shortage, and most stock up even at the retailer and wholesaler, which the port does not supply directly. On average the warning raises the cost of every LLM chain, while it lowers the cost of the best benchmark. The rise is significant for two of the four models, whose chains pay more on every demand path. Even when the warning proves right and the port suspends, it does not measurably lower the cost of an…",
+   "authors": [
+    "Hanseon Joo",
+    "Minjong Cheon"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI",
+    "cs.CE"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39259"
+   }
+  }
+ },
+ "arxiv:2611.40366": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40366",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Planning Ahead Under Rate Limits: Rolling-Horizon CP-SAT Scheduling for Heterogeneous LLM Agent Fleets",
+   "url": "https://arxiv.org/abs/2611.40366",
+   "summary": "Multi-step LLM workflows increasingly mix models from several providers. Each model has its own skills, price, speed, context window and reliability, and providers cap the tokens and requests a client may send per minute. Deciding which model runs each task and when is therefore a scheduling problem, yet most orchestrators decide one call at a time. We formulate it as a constraint program solved with OR-Tools CP-SAT. Each feasible (task, model) pair is an optional interval, and a second, 60-second interval per pair turns these per-minute limits into two cumulative constraints without time buckets. Precedence, concurrency and the budget are constraints (the budget is relaxed only when it cannot be met), and the objective trades makespan, cost and risk. Because LLM calls drift from their estimates, fail and spawn follow-up work, a rolling-horizon engine re-solves the remaining work when execution departs from the plan. On 20 held-out random workflows with 3 stochastic realizations each, in a seeded simulator with common random numbers, the scheduler finishes 98.8 s sooner than a capacity-aware online HEFT baseline (95% CI [59.9, 140.6]; a 45% reduction) and costs 11% less, with a me…",
+   "authors": [
+    "Pouria Mortezaagha",
+    "Arya Rahgozar"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40366"
+   }
+  }
+ },
+ "arxiv:2611.39870": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39870",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+   "url": "https://arxiv.org/abs/2611.39870",
+   "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for large-scale models or optimizes post-training in isolation, leaving the end-to-end training of small agentic models poorly understood. We show that downstream agentic performance is strongly conditioned on the capabilities and behavioral support established during pre-training; post-training sharpens what the base model can already express, but does not reliably recover what it cannot. We recursively optimize pre-training and mid-training data mixtures through influence-based selection and performance feedback, introducing synthetic cross-domain bridge data to mitigate capability competition. We identify sampling lift as an early indicator of post-training potential and develop a readiness predictor to anticipate diminishing returns from pre-training. During post-training, joint supervisio…",
+   "authors": [
+    "Changsheng Zhao",
+    "Ernie Chang",
+    "Zechun Liu",
+    "Dylan R. Ashley",
+    "Matteo Paltenghi",
+    "Vikas Chandra",
+    "Yangyang Shi",
+    "Raghuraman Krishnamoorthi"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39870"
+   }
+  }
+ },
+ "arxiv:2611.39666": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39666",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "BehaviorPilot: Behavior-Guided Data Synthesis for Tool-Using Agents",
+   "url": "https://arxiv.org/abs/2611.39666",
+   "summary": "Training tool-using agents requires diverse interaction data and reliable execution feedback. Recent approaches adopt scenario-centric synthesis, generating environments and tasks across domains and tool configurations. However, scenario diversity does not ensure broad behavioral coverage: tasks from different scenarios may repeatedly exercise the same interaction patterns while leaving others underrepresented. To enable explicit control over behavioral coverage, we introduce tool-use behaviors as a representation of recurring interaction patterns and propose BehaviorPilot, a behavior-guided data synthesis framework. BehaviorPilot integrates three modules: behavior taxonomy induction to build a hierarchical behavioral representation from open-source trajectories for task synthesis and model diagnosis; behavior-conditioned data synthesis to generate executable tasks targeting selected behavior combinations and retain rollouts that pass task verification and cover the target behaviors; and iterative behavior-guided refinement to target model weaknesses by allocating additional synthesis budget in proportion to per-behavior failure rates on a fixed, behavior-balanced validation set. …",
+   "authors": [
+    "Yuhao Huang",
+    "Zengran Wang",
+    "Zhishan Zhou",
+    "Yang Zhang",
+    "Weibo Gong"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39666"
+   }
+  }
+ },
+ "arxiv:2611.38421": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38421",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+   "url": "https://arxiv.org/abs/2611.38421",
+   "summary": "When an LLM coding agent's context window fills, compaction replaces its history with something shorter. Compaction (context compression) methods are usually judged by whether relevant information survives or how a compacted agent performs on benchmarks. We instead ask whether the agent carried on in its task as it was doing before compaction. In the Pi coding-agent harness, we compare Pi's default model summary with two alternatives: transparent-compact-pi (TC), our own design, and pi-vcc, a third-party extension taking a similar approach. We tested them on a natural case from an agentic-coding session, in which an agent using a local model (Qwen3.8-27B) settled on a solution to its task, but after its first compaction, before building anything, changed course and produced a workaround. We forked the session just before compaction and varied the compactor over 35 runs per arm. TC continued the pre-compaction direction significantly more often than both alternatives; with compaction switched off the agent continued it in all 15 runs, supporting the test as a measure of continuity. Without TC's agent-facing guidance on the compacted state, the agent kept its direction somewhat, but…",
+   "authors": [
+    "Felix Woolford",
+    "Keisuke Suzuki"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38421"
+   }
+  }
+ },
+ "arxiv:2611.37962": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.37962",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+   "url": "https://arxiv.org/abs/2611.37962",
+   "summary": "Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of their cost, redefining the Pareto frontier for multi-model systems.",
+   "authors": [
+    "Akash Gupta",
+    "Srinivas Billa",
+    "Xavi Amatriain"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL",
+    "cs.MA"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.37962"
+   }
+  }
+ },
+ "arxiv:2611.38588": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38588",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+   "url": "https://arxiv.org/abs/2611.38588",
+   "summary": "Identifying the root causes of failures in large language model (LLM) agents is difficult because errors may propagate across multiple trajectory steps, thereby obscuring their true origins. User feedback can often point to specific problems in agent behavior, providing direct evidence for tracing error origins. To this end, we propose Static Intervention for Root Cause Attribution (SIRCA), a method that leverages user feedback to localize root causes in agent trajectories without replaying agent execution. SIRCA uses negative user feedback as an attribution anchor, constructing an attribution graph to model error origins and their propagation processes. For trajectories without negative user feedback, it instead constructs alternative anchors from task failure information. SIRCA then determines the final root causes through LLM-based evaluation of static intervention repair proposals. On the Algorithm Generated (AG) and Hand Crafted (HC) datasets of Who&When, SIRCA achieves relative improvements of 36.59% and 13.51%, respectively, in root cause localization accuracy over the strongest baseline on each dataset. On the multi root cause wireless agent dataset with user feedback, SIR…",
+   "authors": [
+    "Kun Jiang",
+    "Han Lin",
+    "Xingyu Liao",
+    "Guang Yang",
+    "Mengjie Zhang",
+    "Sijie Wu",
+    "Kai Zhang",
+    "Xingyu Yan",
+    "Bowen Liu",
+    "Jiantao Ye",
+    "Qitao Song",
+    "Xubin Li",
+    "Xin Chen"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38588"
+   }
+  }
+ },
+ "arxiv:2611.38132": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.38132",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "url": "https://arxiv.org/abs/2611.38132",
+   "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition through a skill-search meta-skill. Agents use the meta-skill to autonomously formulate queries for the current step, inspect candidate skills, load suitable ones, and search again as new needs arise. Training a skill search model for this paradigm requires data that capture both what agents search for during execution and which skills help them make progress. To obtain these data, we develop a skill-grounded synthesis pipeline that produces nearly 100K executable tasks and collect trajectories from agents performing them. From these trajectories, we extract search queries and derive supervision based on skill relevance, adoption, and utility to train our skill searcher with a masked contrastive…",
+   "authors": [
+    "Venus Team",
+    "Sunhao Dai",
+    "Changle Qu",
+    "Minghao Tang",
+    "Xiaofeng Wu",
+    "Jingwen Chen",
+    "Shiyu Ni",
+    "Qiao Tong",
+    "Guoqing Wang",
+    "Changshuo Zhang",
+    "Keping Bi",
+    "Changhua Meng",
+    "Weiqiang Wang"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.IR",
+    "large language model (LLM) agents",
+    "external skills",
+    "skill repositories",
+    "skill search",
+    "on-demand skill acquisition",
+    "skill-search meta-skill",
+    "skill-grounded synthesis pipeline",
+    "executable tasks",
+    "agent trajectories",
+    "search queries"
+   ],
+   "metrics": {
+    "upvotes": 74.0,
+    "comments": 3.0,
+    "github_stars": 12.0
+   },
+   "affiliations": [
+    "inclusionAI"
+   ],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.38132",
+    "HF": "https://huggingface.co/papers/2611.38132",
+    "Code": "https://github.com/inclusionAI/Skill-Venus",
+    "Project": "https://huggingface.co/collections/inclusionAI/skill-venus"
+   }
+  }
+ },
+ "arxiv:2611.40412": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40412",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Sales Forecasting Using High-Performance Computing",
+   "url": "https://arxiv.org/abs/2611.40412",
+   "summary": "This paper aims to improve inventory management and assortment planning of a national retailer through reliable and efficient sales forecasting. It builds on the \"bottoms-up approach\" model currently used by the company by creating a robust regression model with optimal interaction terms, feature engineering, and hyper-parameter tuning using high-performance computing. Exploratory data analysis was performed on three categories of data (batteries, brakes, and filters), which provided information about the demographics of customers, the geography of the store regions, gross revenue, and quantity sold for the past two years at a unique SKU-store combination. Data aggregation and other transformations were done as per business requirements and for ease of modeling. Advanced programming was performed using the Bell cluster and Dask machine learning libraries. Several feature engineering experiments were carried out to create second-degree interaction terms, PCA analysis, and so on. The response variable was predicted by building several models such as linear regression, lasso regression, and OLS. The final regression model selected has the highest adjusted R-square and least root mean…",
+   "authors": [
+    "Sowmya Bhatraju",
+    "Pavan Ghantasala",
+    "Yu Lin Tai",
+    "Ashutosh Porwal",
+    "Swati Srivastava",
+    "Vineet Suhas Soni",
+    "Yang Wang"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.LG",
+    "cs.DC",
+    "stat.AP"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40412"
+   }
+  }
+ },
+ "doi:10.68337/cpsm.v1.i3.2026-067": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "doi:10.68337/cpsm.v1.i3.2026-067",
+   "source": "openalex",
+   "source_name": "OpenAlex",
+   "kind": "paper",
+   "title": "Data-Driven Decision-Making and Retail Supply Chain Performance: Empirical Evidence from the Retail Sector",
+   "url": "https://doi.org/10.68337/cpsm.v1.i3.2026-067",
+   "summary": "Retail performance increasingly depends on the ability of companies to turn raw data into strategic action. This paper examines data-driven decision-making (DDDM) and its impact on supply chain performance in the retail sector. Data were collected from 389 retail observations across five regions and five product categories in Karnataka, Goa, and neighboring areas. The study develops and evaluates a structural equation model (SEM) of the directional relationships among demand forecasting, inventory management, order fulfillment, cost efficiency, customer satisfaction, and revenue outcomes. Three competing SEM specifications, namely an unrestricted saturated model, a restricted independence model, and a modified intermediate model, were assessed with the corrected Akaike information criterion (AICc), the comparative fit index (CFI), and the root mean square error of approximation (RMSEA). The saturated model was the best-fitting specification (CFI = 1.0; RMSEA = 0.0; AICc weight = 1.0). In the regression estimates, demand forecasting had substantial positive effects on units sold (β = 0.994, p < 0.0001) and inventory (β = 0.695, p < 0.0001) and a small negative effect on price (β = …",
+   "authors": [
+    "Vandana N. Revankar",
+    "Waseeha Firdose",
+    "Sailaja Madhu"
+   ],
+   "published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "conference-paper"
+   ],
+   "metrics": {
+    "citations": 0.0
+   },
+   "affiliations": [
+    "Dayananda Sagar Business Academy",
+    "Government of Karnataka",
+    "G.S. Science, Arts And Commerce College",
+    "Department of Management, Dayananda Sagar Business Academy, Bengaluru, India",
+    "Government Ramnarayan Chellaram College of Commerce and Management, Bengaluru, India",
+    "Department of Commerce, MES College of Arts, Commerce and Science, Bengaluru, India"
+   ],
+   "links": {
+    "OpenAlex": "https://openalex.org/W7241605514"
+   }
+  }
+ },
+ "arxiv:2611.41820": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41820",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+   "url": "https://arxiv.org/abs/2611.41820",
+   "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drives one tool-calling agent per problem, while the node's CPUs compile, measure and search around it. The agent edits the reference proof through tools that compile and score it in the problem's own Lean project, and every valid proof is kept as a scored candidate. Each problem runs a discovery and then a refinement phase; long conversations are rebuilt from checkpoints, model-free passes improve the best candidate, and the final choice compiles candidates on every Lean version the problem lists. All problems run concurrently in one job that ends within the 48-hour limit, setup included (the submitted proofs took 47.8 hours from the first setup step, selection included). Self-hosting on A100 required three compatibility fixes, and t…",
+   "authors": [
+    "Ke Zhang",
+    "Pengzhen Lin",
+    "Zhouxing Shi",
+    "Maziar Raissi"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.AI"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41820"
+   }
+  }
+ },
+ "arxiv:2611.40810": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40810",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
+   "url": "https://arxiv.org/abs/2611.40810",
+   "summary": "Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog …",
+   "authors": [
+    "Junxiang Zeng",
+    "Haopeng Jin",
+    "Bingkang Shi",
+    "Tao Yu",
+    "Yifei Ma",
+    "Tianyu Zong",
+    "Zhenyu Guan",
+    "Hao Liu",
+    "Hongzhu Yi"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CV"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40810"
+   }
+  }
+ },
+ "arxiv:2611.39243": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.39243",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?",
+   "url": "https://arxiv.org/abs/2611.39243",
+   "summary": "Multimodal agents increasingly work through long sequences of visual tasks. What happens when a recurring pattern lies outside the task? A home robot fetching household items might encounter Harry Potter books, clothing, and collectibles across different rooms. Can it connect those observations, retain them through memory compaction, and use or communicate the pattern when appropriate? In multi-agent systems, observations may be split across subagents, and the pattern may only become apparent when an orchestrator connects them. We introduce Periphery-Bench, a benchmark built from procedurally generated household environments viewed from an agent's perspective. Agents carry out 24 household tasks while unannounced patterns develop alongside them. Some remain incidental, some become useful later, and others are spurious or eventually break. Matched environments preserve the primary tasks while disrupting the relationships that define the patterns. We measure what emerges spontaneously in agents' behavior, memory, and subagent handoffs, and separately probe what agents identify when explicitly asked after the tasks. We evaluate four multimodal agents. With the shortcut present, three…",
+   "authors": [
+    "Md Awsafur Rahman",
+    "Bowen Zhang",
+    "Umang Garg",
+    "B. S. Manjunath"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CV"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.39243"
+   }
+  }
+ },
+ "arxiv:2611.40554": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40554",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
+   "url": "https://arxiv.org/abs/2611.40554",
+   "summary": "A swarm of large language model (LLM) agents has demonstrated remarkable abilities in solving complex tasks by interacting and coordinating with one another at scale. In this work, we investigate how communication affects the behavior of LLMs in repeated multi-agent interactions with incomplete information, such as the Iterated Prisoner's Dilemma and Public Good Game. Our multi-level analysis of agents' signaling behavior, chain of thought, layer activations, and population dynamics reveals that communication generally allows honest agents to signal intent and repair reputations while providing a deceptive agent with a credible excuse for continued exploitation. Whether this amplification is self-correcting depends on the reciprocity structure of the game. Together, these findings underscore crucial ethical and strategic considerations for the responsible deployment of multi-agent systems.",
+   "authors": [
+    "Chaipat Tirapongprasert",
+    "Rajarshi Das",
+    "Parijat Dube"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.MA",
+    "cs.CL",
+    "cs.GT"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40554"
+   }
+  }
+ },
+ "arxiv:2611.40487": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40487",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models",
+   "url": "https://arxiv.org/abs/2611.40487",
+   "summary": "Translating cognitive models across heterogeneous cognitive architectures is a critical yet unresolved challenge in computational cognitive science, with significant implications for model reusability, interoperability, and cross-framework validation. This paper explores the feasibility of using a Large Language Model (LLM) to facilitate automated translation between ACT-R and Soar, two widely adopted cognitive modeling frameworks. We explore the feasibility of LLM-assisted translation and identify translation patterns, offering a methodological foundation for future quantitative evaluation. Through a series of controlled translation experiments and iterative prompt engineering cycles, we identify and validate a generalized translation pattern that supports bi-directional model interoperability. Our findings reveal that while LLMs demonstrate promising capabilities in syntactic scaffolding and partial semantic mapping, human-in-the-loop intervention remains critical for ensuring executable and cognitively plausible model outputs. The study offers insights into the potentials and limitations of leveraging LLMs for cross-architecture translation and provides a methodological foundat…",
+   "authors": [
+    "Parth Ganeriwala",
+    "Siyu Wu",
+    "Siddhartha Bhattacharyya",
+    "Frank E. Ritter"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LO"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40487"
+   }
+  }
+ },
+ "arxiv:2611.40349": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.40349",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+   "url": "https://arxiv.org/abs/2611.40349",
+   "summary": "Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interactions and the hierarchical order induced by residual quantization. We argue that these two structures should be modeled on their respective positional axes. Based on this insight, we propose SimPos, a simple structure-aware positional modeling method that replaces the Transformer backbone's positional encoding with separate interaction-level and residual-level attention biases, requiring no additional learnable parameters. Experiments on four real-world recommendation datasets with different backbones and residual tokenizers show that SimPos consistently outperforms existing positional encoding methods, with relative gains of up to +24.88% in Recall@5. These results indicate that positional encoding matters in semantic ID-based generative recommendation, and that directly inherit…",
+   "authors": [
+    "Yuqing Liu",
+    "Huiyuan Chen",
+    "Jingru Cheng",
+    "Geo Zhang",
+    "Philip S. Yu"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.IR",
+    "cs.LG"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.40349"
+   }
+  }
+ },
+ "arxiv:2611.41551": {
+  "first_seen": "2026-12-02",
+  "item": {
+   "key": "arxiv:2611.41551",
+   "source": "arxiv",
+   "source_name": "arXiv",
+   "kind": "paper",
+   "title": "Explainable Detection of Anomalous Unit Prices in Public Procurement: Robust Screening and Learned Ranking on Annotated Verdicts",
+   "url": "https://arxiv.org/abs/2611.41551",
+   "summary": "Public e-procurement systems publish millions of purchased items with unit prices, yet price screening still relies on manual comparison or on procedure-level red flags that ignore what was bought and at what price. We present a two-stage method for detecting anomalous unit prices of individual procured items and explaining each decision. The first stage makes item records comparable - converting per-package prices to prices per kilogram or litre, grouping items by classification code and unit, and splitting groups by the semantics of their descriptions - and screens each group with robust statistical and density-based rules. The second stage, a monotone gradient-boosting ranking model, re-scores the screening signals by how likely an annotator is to confirm the item; decisions are explained with Shapley values. We evaluate on 16,103 food items from the Ukrainian Prozorro system with a stratified, design-weighted sample of 400 items. The labels were produced by a large language model under a written protocol and checked by a non-expert human on 80 items (kappa = 0.64); they are not verdicts of professional auditors. A sighted annotation round confirmed the earlier system's flags m…",
+   "authors": [
+    "Dmytro Babarytskyi",
+    "Tetiana Bilova",
+    "Oleksandr Babarytskyi"
+   ],
+   "published": "2026-12-01T05:00:00Z",
+   "tags": [
+    "cs.LG",
+    "cs.CY"
+   ],
+   "metrics": {},
+   "affiliations": [],
+   "links": {
+    "PDF": "https://arxiv.org/pdf/2611.41551"
    }
   }
  }
