@@ -4,15 +4,17 @@
    "recsys": 0.95,
    "visual_multimodal": 0.95,
    "search_ranking": 0.9975,
-   "catalog_genai": 1.05,
+   "catalog_genai": 0.9975,
    "model_releases": 1.05,
-   "agents_production": 1.1025,
-   "ml_tooling": 1.05
+   "agents_production": 1.0474,
+   "ml_tooling": 1.05,
+   "shopping_agents": 0.95
   },
   "sources": {
    "openalex": 0.95,
    "hf_papers": 1.1025,
-   "reddit:LocalLLaMA": 1.05
+   "reddit:LocalLLaMA": 1.05,
+   "arxiv": 0.95
   }
  },
  "votes": [
@@ -60,6 +62,18 @@
    ],
    "source": "hf_papers",
    "title": "Harness^2: Recursive Agent Harnessing for an Open World"
+  },
+  {
+   "ts": "2026-12-01T02:00:48+00:00",
+   "item_id": "421b4a50dbfa",
+   "direction": "down",
+   "topics": [
+    "shopping_agents",
+    "agents_production",
+    "catalog_genai"
+   ],
+   "source": "arxiv",
+   "title": "Pixie: A Context-Aware Multi-Agent Multi-Modal Large Language Models (LLM) Architecture for Digital Marketing"
   }
  ]
 }
